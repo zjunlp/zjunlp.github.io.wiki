@@ -1,14 +1,14 @@
 # Selected Recent Publications
 
 ## Survey Papers
-* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
-[`Code`](https://github.com/HICAI-ZJU/KANO) | `Model`
+* Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
 
-##  Knowledge Graph
+## Research Papers
 ### KG Construction
 ### KG Reasoning
 ### KG-augmented Deep Models
-
+* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
+[`Code`](https://github.com/HICAI-ZJU/KANO) | `Model`
 * Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/forum?id=XGagtiJ8XC&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2023%2FConference%2FAuthors%23your-submissions)). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`Code`](https://github.com/HICAI-ZJU/PromptProtein) | [`Resource`](https://hicai-zju.github.io/ProteinPromptEngineering/)
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. **International Joint Conference on Artificial Intelligenc(IJCAI)**. 2023. <br>
@@ -25,8 +25,6 @@
 [`Code`](https://github.com/ZJUFanLab/scDeepSort) | `Resource` 
 
 
-##  Large Language Model
-* Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
 <!--`Code`| `Resource`--> 
 * Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. [Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs](https://arxiv.org/abs/2302.01859). **International Joint Conference on Artificial Intelligence(IJCAI)**. 2023. <br>
 <!--`Code`| `Resource`--> 
@@ -59,4 +57,4 @@
 * Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. [KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction](https://dl.acm.org/doi/abs/10.1145/3485447.3511998).  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br>
 [`Code`](https://github.com/zjunlp/knowprompt) | `Resource`  
 
-##Application Papers
+## Application Papers
