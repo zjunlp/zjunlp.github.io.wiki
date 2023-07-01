@@ -20,7 +20,7 @@
   - [e-Commerce](#Business-Knowledge-Graphs)
   - [Others](#Others)
 
-## Survey Papers
+## Survey Papers [🔝](#)
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. [Reasoning with Language Model Prompting: A Survey](https://arxiv.org/abs/2212.09597). **Annual Meeting of the Association for Computational Linguistics(ACL)**. 2023. <br>
