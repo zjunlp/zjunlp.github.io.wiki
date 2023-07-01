@@ -1,6 +1,6 @@
 # Table of Contents
 - [Survey Papers](#Survey-Papers)
-- [Tool and Resource Papers](#Tool-and-Resource-Papers)
+- [Tool & Resource Papers](#Tool-\&-Resource-Papers)
 - [Research Papers](#Research-Papers)
   - [Knowledge Graphs](#Knowledge-Graphs)
     - [Extraction AND KG Construction](#Extraction-AND-KG-Construction)
@@ -33,7 +33,7 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 
-## Tool AND Resource Papers
+## Tool & Resource Papers
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
