@@ -9,7 +9,7 @@
     - [KG-augmented Deep Models](#KG-augmented-Deep-Models)
   - [Pretrained Language Models](#Pretrained-Language-Models)
     - [Prompt Tuing](Prompt-Tuing)
-    - [Structure Knowledge Pretraining](Structure-Knowledge-Pretraining)
+    - [Knowledge Injection & Structure Knowledge Pretraining](Knowledge-Injection-&-Structure-Knowledge-Pretraining)
     - [Model Editing]
     - [Protein Pretraining](#Protein-Pretraining)
 
