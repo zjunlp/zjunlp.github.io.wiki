@@ -35,7 +35,7 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 [🔝](#)
 
 ## Tool & Resource Papers
-* Zhang, N., Xu, X., Tao, L., Yu, H., Ye, H., Xie, X., Chen, X., Li, Z., Li, L., Liang, X., Yao, Y., Deng, S., Zhang, Z., Tan, C., Huang, F., Zheng, G., & Chen, H. (2022). DeepKE: A Deep Learning Based Knowledge Extraction Toolkit for Knowledge Base Population. Conference on Empirical Methods in Natural Language Processing. <br>
+* Zhang, Ningyu, Xin Xu, Li Tao, Haiyang Yu, Hongbin Ye, Xin Xie, Xiang Chen, Zhoubo Li, Lei Li, Xiaozhuan Liang, Yunzhi Yao, Shumin Deng, Zhenru Zhang, Chuanqi Tan, Fei Huang, Guozhou Zheng and Huajun Chen. “DeepKE: A Deep Learning Based Knowledge Extraction Toolkit for Knowledge Base Population.” Conference on Empirical Methods in Natural Language Processing (2022). <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
