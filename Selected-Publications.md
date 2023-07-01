@@ -30,8 +30,8 @@
 * Hongbin Ye, Ningyu Zhang, Hui Chen and Huajun Chen*. Generative Knowledge Graph Construction: A Review. EMNLP2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Chen*. Knowledge-aware Zero-Shot Learning: Survey and Perspective. IJCAI2021 Survey Track. <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
-
+[`arxiv`](#) | [`Code`](#) | [`Model`](#) <br>
+[🔝](#)
 
 ## Tool & Resource Papers
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
