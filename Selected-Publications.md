@@ -1,7 +1,7 @@
 # Table of Contents
 - [Survey Papers](#Survey-Papers)
 - [Research Papers](#Research-Papers)
-  - [KG Construction](#Research-Papers)
+  - [KG Construction](#KG-Construction)
 - [Applications Papers](#Applications-Papers)
 
 ## Survey Papers
