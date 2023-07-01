@@ -3,13 +3,13 @@
 - [Tool & Resource Papers](#Tool--Resource-Papers)
 - [Research Papers](#Research-Papers)
   - [Knowledge Graphs](#Knowledge-Graphs)
-    - [Extraction AND KG Construction](#Extraction-AND-KG-Construction)
-    - [Representation AND KG Embedding](#Representation-AND-KG-Embedding)
-    - [Reasoning AND KG Pretrainig](#Reasoning-AND-KG-Pretrainig)
+    - [Extraction & KG Construction](#Extraction--KG-Construction)
+    - [Representation & KG Embedding](#Representation--KG-Embedding)
+    - [Reasoning & KG Pretrainig](#Reasoning--KG-Pretrainig)
     - [KG-augmented Deep Models](#KG-augmented-Deep-Models)
   - [Pretrained Language Models](#Pretrained-Language-Models)
-    - [Prompt Tuing](Prompt-Tuing)
-    - [Knowledge Injection AND Structure Knowledge Pretraining](Knowledge-Injection-AND-Structure-Knowledge-Pretraining)
+    - [Prompt Learning & Instruction-tuning](Prompt-Learning--Instruction-tuning)
+    - [Knowledge Injection & Structure Knowledge Pretraining](Knowledge-Injection--Structure-Knowledge-Pretraining)
     - [Model Editing]
     - [Protein Pretraining](#Protein-Pretraining)
 
@@ -33,7 +33,7 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 
-## Tool \& Resource Papers
+## Tool & Resource Papers
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
@@ -41,7 +41,7 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 
 ## Research Papers
 ### Knowledge Graphs
-#### Extraction AND KG Construction
+#### Extraction & KG Construction
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **Special Interest Group on Information Retrieval (SIGIR)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Lei Li, Shuofei Qiao, Ningyu Zhang, Chuanqi Tan, Yong Jiang, Fei Huang, Huajun Chen*. One Model for All Domains: Collaborative Domain-Prefix Tuning for Cross-Domain NER. IJCAI2023.
@@ -66,7 +66,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Zhiyuan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-#### Representation AND KG Embedding
+#### Representation & KG Embedding
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
@@ -79,7 +79,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, and Huajun Chen*. FedE: Embedding Knowledge Graphs in Federated Setting.  The 10th International Joint Conference on Knowledge Graphs. IJCKG2021. (Best Paper Award)
 
-#### Reasoning AND KG Pretrainig
+#### Reasoning & KG Pretrainig
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
@@ -103,7 +103,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 ### Pretrained Language Models
-#### Prompt Learning AND Instruction-tuning
+#### Prompt Learning & Instruction-tuning
 * Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://arxiv.org/abs/2205.14704). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2022. <br> 
 [`Code`](https://github.com/zjunlp/PromptKG/tree/main/research/RetroPrompt) | `Resource` 
 * Ningyu Zhang, Luoqiu Li, Xiang Chen, Shumin Deng, Zhen Bi, Chuanqi Tan, Fei Huang, Huajun Chen*. Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners.. Tenth International Conference on Learning Representations. ICLR2022. <br>
@@ -113,7 +113,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-#### Knowledge Injection AND Structure Knowledge Pretraining
+#### Knowledge Injection & Structure Knowledge Pretraining
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
