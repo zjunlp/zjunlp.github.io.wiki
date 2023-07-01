@@ -29,7 +29,7 @@
 [`arxiv`](#) | [`Code`](https://github.com/zjunlp/Prompt4ReasoningPapers) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Hui Chen and Huajun Chen*. Generative Knowledge Graph Construction: A Review. EMNLP2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Chen*. Knowledge-aware Zero-Shot Learning: Survey and Perspective. IJCAI2021 Survey Track. <br>
+* Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Chen*. Knowledge-aware Zero-Shot Learning: Survey and Perspective. IJCAI2021 Survey Track. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#) <br>
 
 [🔝](#)
