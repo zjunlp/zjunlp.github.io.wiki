@@ -1,9 +1,11 @@
 # Table of Contents
 - [Survey Papers](#Survey-Papers)
 - [Research Papers](#Research-Papers)
-  - [KG Construction](#KG-Construction)
-  - [Reasoning](#KG-Construction)
-  - [Prompt Tuing]
+  - Knowledge Graphs
+    - [KG Construction](#KG-Construction)
+    - [Reasoning](#KG-Construction)
+  - Large Language Models
+    - [Prompt Tuing]
   
 - [Applications Papers](#Applications-Papers)
   - [Protein Pretraining]
