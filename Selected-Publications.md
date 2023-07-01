@@ -27,6 +27,7 @@
 Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Chen*. Knowledge-aware Zero-Shot Learning: Survey and Perspective. IJCAI2021 Survey Track. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
+
 ## Tool & Resource Papers
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -54,6 +55,10 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 * Dongfang Lou, Zhilin Liao, Ningyu Zhang and Huajun Chen*. MLBiNet: A Cross-Sentence Collective Event Detection Network. ACL2021 main conference.  (CCF A).
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Huajun Chen*.  Document-level Relation Extraction as Semantic Segmentation. IJCAI2021. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction with Generative Transformer. AAAI2021. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Zhiyuan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 #### Representations & KG Embedding
@@ -130,7 +135,11 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 * Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022.
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Ningyu Zhang, Shumin Deng, Huajun Chen*. AliCG: Fine-grained and Evolable Conceptual Graph Construction for Semantic Search at Alibaba. KDD2021.  (CCF A).
+* Ningyu Zhang, Shumin Deng, Huajun Chen*. AliCG: Fine-grained and Evolable Conceptual Graph Construction for Semantic Search at Alibaba. KDD2021.  (CCF A). <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Wen Zhang, Ganqiang Ye, Wei Zhang, Huajun Chen*. Billion-scale Pre-trained E-commerce Knowledge Graph Model. ICDE2021. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Chi-Man Wong,Fan Feng, Wen Zhang, Chi-Man Vong, Hui Chen, Yichi Zhang, Peng He, Huan Chen, Kun Zhao, Huajun Chen*. Improving Conversational Recommender System by Pretraining Billion-scale Knowledge Graph. ICDE2021.<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 ### Others
