@@ -32,7 +32,7 @@
 Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Chen*. Knowledge-aware Zero-Shot Learning: Survey and Perspective. IJCAI2021 Survey Track. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#) <br>
 
-# [🔝](#)
+[🔝](#)
 
 ## Tool & Resource Papers
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
@@ -40,7 +40,7 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 * Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-# [🔝](#)
+[🔝](#)
 
 ## Research Papers
 ### Knowledge Graphs
@@ -69,7 +69,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Zhiyuan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-# [🔝](#)
+[🔝](#)
 #### Representation & KG Embedding
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -83,7 +83,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, and Huajun Chen*. FedE: Embedding Knowledge Graphs in Federated Setting.  The 10th International Joint Conference on Knowledge Graphs. IJCKG2021. (Best Paper Award)
 
-# [🔝](#)
+[🔝](#)
 #### Reasoning & KG Pretrainig
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -95,7 +95,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022)  <br>
 
-# [🔝](#)
+[🔝](#)
 #### KG-augmented Deep Models
 * Zhuo Chen,Yufeng Huang,Jiaoyan Chen,Yuxia Geng,Wen Zhang, Yin Fang,Jeff Z. Pan, Huajun Chen*. DUET: Cross-modal Semantic Grounding for Contrastive Zero-shot Learning. Thirty-Seventh AAAI Conference on Artificial Intelligence.  AAAI2023 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -108,7 +108,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Yuxia Geng, Jiaoyan Chen, Zhuo Chen, Jeff Z. Pan, Zhiquan Ye, Zonggang Yuan, Yantao Jia and Huajun Chen*. OntoZSL: Ontology-enhanced Zero-shot Learning. TheWebConference. WWW2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-# [🔝](#)
+[🔝](#)
 
 ### Pretrained Language Models
 #### Prompt Learning & Instruction-tuning
@@ -121,7 +121,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-# [🔝](#)
+[🔝](#)
 #### Knowledge Injection & Structure Knowledge Pretraining
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -139,7 +139,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
 [`arxiv`](https://arxiv.org/abs/2201.11147) | [`Code`](https://github.com/zjunlp/OntoProtein) | [`Model`](https://www.huggingface.co/zjunlp/OntoProtein)
 
-# [🔝](#)
+[🔝](#)
 
 ### Molecular Deep Models
 * Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
@@ -148,7 +148,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`Code`](https://github.com/HICAI-ZJU/GS-Meta) | `Resource`
 * Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://ojs.aaai.org/index.php/AAAI/article/view/20313). **Association for the Advancement of Artificial Intelligence(AAAI)**. 2022. <br>
 
-# [🔝](#)
+[🔝](#)
 
 #### AI for Single Cell
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. [Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk](https://www.nature.com/articles/s41467-022-32111-8). **Nature Communications**. 2022. <br>
@@ -157,7 +157,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`Code`](https://github.com/ZJUFanLab/bulk2space) | [`Model`]()
 * Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*.  [scDeepSort: a Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052?login=false). **Nucleic Acids Research**. 2021. <br>
 
-# [🔝](#)
+[🔝](#)
 
 #### Business Knowledge Graphs
 * Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  (CCF A).
@@ -172,7 +172,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Chi-Man Wong,Fan Feng, Wen Zhang, Chi-Man Vong, Hui Chen, Yichi Zhang, Peng He, Huan Chen, Kun Zhao, Huajun Chen*. Improving Conversational Recommender System by Pretraining Billion-scale Knowledge Graph. ICDE2021.<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-# [🔝](#)
+[🔝](#)
 
 #### Others
 * Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. ICDE2023.  (CCF A).
