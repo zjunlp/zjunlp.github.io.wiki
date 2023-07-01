@@ -8,9 +8,9 @@
     - [Reasoning & KG Pretrainig](#Reasoning--KG-Pretrainig)
     - [KG-augmented Deep Models](#KG-augmented-Deep-Models)
   - [Pretrained Language Models](#Pretrained-Language-Models)
-    - [Prompt Learning & Instruction-tuning](Prompt-Learning--Instruction-tuning)
-    - [Knowledge Injection & Structure Knowledge Pretraining](Knowledge-Injection--Structure-Knowledge-Pretraining)
-    - [Model Editing]
+    - [Prompt Learning & Instruction-tuning](#Prompt-Learning--Instruction-tuning)
+    - [Knowledge Injection & Structure Knowledge Pretraining](#Knowledge-Injection--Structure-Knowledge-Pretraining)
+    - [Model Editing](#)
     - [Protein Pretraining](#Protein-Pretraining)
 
 - [Application Papers](#Application-Papers)
