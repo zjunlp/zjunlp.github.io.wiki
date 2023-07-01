@@ -18,9 +18,9 @@
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. [Reasoning with Language Model Prompting: A Survey](https://arxiv.org/abs/2212.09597). **Annual Meeting of the Association for Computational Linguistics(ACL)**. 2023. <br>
-[`Code`](https://github.com/zjunlp/Prompt4ReasoningPapers) | `Resource` 
+[`arxiv`](#) | [`Code`](https://github.com/zjunlp/Prompt4ReasoningPapers) | [`Model`](#)
 * Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. [Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs](https://arxiv.org/abs/2302.01859). **International Joint Conference on Artificial Intelligence(IJCAI)**. 2023. <br>
-
+[`arxiv`](#) | [`Code`](https://github.com/zjunlp/Prompt4ReasoningPapers) | [`Model`](#)
 ## Research Papers
 ### Knowledge Graphs
 #### KG Construction
