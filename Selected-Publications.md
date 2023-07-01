@@ -13,11 +13,11 @@
     - [Model Editing]
     - [Protein Pretraining](#Protein-Pretraining)
 
-- [Applications Papers](#Applications-Papers)
+- [Application Papers](#Application-Papers)
   - [Protein Pretraining](#Protein-Pretraining)
   - [Molecular Deep Models](#Molecular-Deep-Models)
   - [AI for Single Cell](#AI-for-Single-Cell)
-  - [e-Commerce](#e-Commerce)
+  - [e-Commerce](#Business-Knowledge-Graphs)
   - [Others](#Others)
 
 ## Survey Papers
@@ -124,7 +124,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 ## Application Papers
-### Protein Pretraining
+#### Protein Pretraining
 * Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/forum?id=XGagtiJ8XC&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2023%2FConference%2FAuthors%23your-submissions)). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`arxiv`](https://arxiv.org/abs/2201.11147) | [`Code`](https://github.com/zjunlp/OntoProtein) | [`Model`](https://www.huggingface.co/zjunlp/OntoProtein)
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
@@ -136,13 +136,15 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. **International Joint Conference on Artificial Intelligenc(IJCAI)**. 2023. <br>
 [`Code`](https://github.com/HICAI-ZJU/GS-Meta) | `Resource`
 * Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://ojs.aaai.org/index.php/AAAI/article/view/20313). **Association for the Advancement of Artificial Intelligence(AAAI)**. 2022. <br>
-### AI for Single Cell
+
+#### AI for Single Cell
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. [Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk](https://www.nature.com/articles/s41467-022-32111-8). **Nature Communications**. 2022. <br>
 [`Code`](https://github.com/ZJUFanLab/SpaTalk) | [`Model`](http)
 * Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. [De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution](https://www.nature.com/articles/s41467-022-34271-z). **Nature Communications**. 2022. <br>
 [`Code`](https://github.com/ZJUFanLab/bulk2space) | [`Model`]()
 * Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*.  [scDeepSort: a Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052?login=false). **Nucleic Acids Research**. 2021. <br>
-### Business Knowledge Graphs
+
+#### Business Knowledge Graphs
 * Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  (CCF A).
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022.
@@ -155,6 +157,6 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Chi-Man Wong,Fan Feng, Wen Zhang, Chi-Man Vong, Hui Chen, Yichi Zhang, Peng He, Huan Chen, Kun Zhao, Huajun Chen*. Improving Conversational Recommender System by Pretraining Billion-scale Knowledge Graph. ICDE2021.<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
-### Others
+#### Others
 * Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. ICDE2023.  (CCF A).
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
