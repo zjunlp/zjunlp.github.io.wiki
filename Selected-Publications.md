@@ -1,5 +1,8 @@
 # Table of Contents
 - [Survey Papers](#Survey-Papers)
+- [Research Papers](#Research-Papers)
+  - [KG Construction](#Research-Papers)
+- [Applications Papers](#Applications-Papers)
 
 ## Survey Papers
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
@@ -24,8 +27,6 @@
 [`Code`](https://github.com/ZJU-Fangyin/KCL) | `Resource` 
 * Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*.  [scDeepSort: a Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052?login=false). **Nucleic Acids Research**. 2021. <br>
 [`Code`](https://github.com/ZJUFanLab/scDeepSort) | `Resource` 
-
-
 <!--`Code`| `Resource`--> 
 * Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. [Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs](https://arxiv.org/abs/2302.01859). **International Joint Conference on Artificial Intelligence(IJCAI)**. 2023. <br>
 <!--`Code`| `Resource`--> 
