@@ -1,19 +1,22 @@
 # Table of Contents
 - [Survey Papers](#Survey-Papers)
-- [Tool Papers](#Tool-Papers)
+- [Tool & Resource Papers](#Tool-&-Resource-Papers)
 - [Research Papers](#Research-Papers)
-  - Knowledge Graphs
+  - [Knowledge Graphs](#Knowledge-Graphs)
     - [KG Construction](#KG-Construction)
     - [Reasoning](#KG-Construction)
-  - Pretrained Language Models
-    - [Prompt Tuing]
+  - [Pretrained Language Models](#Pretrained-Language-Models)
+    - [Prompt Tuing](Prompt-Tuing)
+    - [Structure Knowledge Pretraining](Structure-Knowledge-Pretraining)
+    - [Model Editing]
+    - [Protein Pretraining](#Protein-Pretraining)
 
 - [Applications Papers](#Applications-Papers)
-  - [Protein Pretraining]
-  - [Molecular Deep Models]
-  - [AI for Single Cell]
-  - [e-Commerce]
-  - [Others]
+  - [Protein Pretraining](#Protein-Pretraining)
+  - [Molecular Deep Models](#Molecular-Deep-Models)
+  - [AI for Single Cell](#AI-for-Single-Cell)
+  - [e-Commerce](#e-Commerce)
+  - [Others](#Others)
 
 ## Survey Papers
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
