@@ -1,6 +1,6 @@
 # Table of Contents
 - [Survey Papers](#Survey-Papers)
-- [Tool Paers](#Tool-Papers)
+- [Tool Papers](#Tool-Papers)
 - [Research Papers](#Research-Papers)
   - Knowledge Graphs
     - [KG Construction](#KG-Construction)
