@@ -35,6 +35,8 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 [🔝](#)
 
 ## Tool & Resource Papers
+* Zhang, N., Xu, X., Tao, L., Yu, H., Ye, H., Xie, X., Chen, X., Li, Z., Li, L., Liang, X., Yao, Y., Deng, S., Zhang, Z., Tan, C., Huang, F., Zheng, G., & Chen, H. (2022). DeepKE: A Deep Learning Based Knowledge Extraction Toolkit for Knowledge Base Population. Conference on Empirical Methods in Natural Language Processing. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
@@ -47,7 +49,7 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 #### Extraction & KG Construction
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **Special Interest Group on Information Retrieval (SIGIR)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Xiang Chen, Lei Li, Shuofei Qiao, Ningyu Zhang, Chuanqi Tan, Yong Jiang, Fei Huang, Huajun Chen*. One Model for All Domains: Collaborative Domain-Prefix Tuning for Cross-Domain NER. IJCAI2023.
+* Xiang Chen, Lei Li, Shuofei Qiao, Ningyu Zhang, Chuanqi Tan, Yong Jiang, Fei Huang, Huajun Chen*. One Model for All Domains: Collaborative Domain-Prefix Tuning for Cross-Domain NER. IJCAI2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Zhen Bi, Shumin Deng, Fei Huang, Huajun Chen. Learning to Ask for Data-Efficient Event Argument Extraction. AAAI2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -59,8 +61,9 @@ Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Ch
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Ningyu Zhang, Shumin Deng, Wei Zhang,Huajun Chen*. Robust Triple Extraction with Cascade Bidirectional Capsule Network. Expert Systems With Applications <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Ningyu Zhang, Hongbin Ye, Shumin Deng,Huajun Chen*. Contrastive Information Extraction with Generative Transformer. IEEE/ACM Transactions on Audio, Speech and Language Processing. 2021
-* Dongfang Lou, Zhilin Liao, Ningyu Zhang and Huajun Chen*. MLBiNet: A Cross-Sentence Collective Event Detection Network. ACL2021 main conference.  (CCF A).
+* Ningyu Zhang, Hongbin Ye, Shumin Deng,Huajun Chen*. Contrastive Information Extraction with Generative Transformer. IEEE/ACM Transactions on Audio, Speech and Language Processing. 2021<br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Dongfang Lou, Zhilin Liao, Ningyu Zhang and Huajun Chen*. MLBiNet: A Cross-Sentence Collective Event Detection Network. ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Huajun Chen*.  Document-level Relation Extraction as Semantic Segmentation. IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -75,13 +78,16 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, Huajun Chen*. Federated Knowledge Graph Completion via Embedding-Contrastive Learning. Knowledge-Based Systems. 
+* Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, Huajun Chen*. Federated Knowledge Graph Completion via Embedding-Contrastive Learning. Knowledge-Based Systems. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Lingbing Guo，Zequn Sun，Mingyang Chen，Wei Hu，Qiang Zhang，Huajun Chen*. Understanding and Improving Knowledge Graph Embedding for Entity Alignment. International Conference on Machine Learning (ICML2022) <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Lingbing Guo, Yuqiang Han, Qiang Zhang,  Huajun Chen*. Deep Reinforcement Learning for Entity Alignment. ACL2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen, Wen Zhang, Yushan Zhu, Hongting Zhou, Zonggang Yuan, Changliang Xu and Huajun Chen*. Meta-Knowledge Transfer for Inductive Knowledge Graph Embedding.  SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, and Huajun Chen*. FedE: Embedding Knowledge Graphs in Federated Setting.  The 10th International Joint Conference on Knowledge Graphs. IJCKG2021. (Best Paper Award)
+* Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, and Huajun Chen*. FedE: Embedding Knowledge Graphs in Federated Setting.  The 10th International Joint Conference on Knowledge Graphs. IJCKG2021. (Best Paper Award)<br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
 #### Reasoning & KG Pretrainig
@@ -94,6 +100,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022)  <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
 #### KG-augmented Deep Models
@@ -112,8 +119,8 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 
 ### Pretrained Language Models
 #### Prompt Learning & Instruction-tuning
-* Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://arxiv.org/abs/2205.14704). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2022. <br> 
-[`Code`](https://github.com/zjunlp/PromptKG/tree/main/research/RetroPrompt) | `Resource` 
+* Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://arxiv.org/abs/2205.14704). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2022. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#) 
 * Ningyu Zhang, Luoqiu Li, Xiang Chen, Shumin Deng, Zhen Bi, Chuanqi Tan, Fei Huang, Huajun Chen*. Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners.. Tenth International Conference on Learning Representations. ICLR2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
@@ -147,6 +154,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. **International Joint Conference on Artificial Intelligenc(IJCAI)**. 2023. <br>
 [`Code`](https://github.com/HICAI-ZJU/GS-Meta) | `Resource`
 * Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://ojs.aaai.org/index.php/AAAI/article/view/20313). **Association for the Advancement of Artificial Intelligence(AAAI)**. 2022. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
 
@@ -160,9 +168,10 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [🔝](#)
 
 #### Business Knowledge Graphs
-* Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  (CCF A).
+* Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022.
+* Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Ningyu Zhang, Shumin Deng, Huajun Chen*. AliCG: Fine-grained and Evolable Conceptual Graph Construction for Semantic Search at Alibaba. KDD2021.  (CCF A). <br>
@@ -175,5 +184,5 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [🔝](#)
 
 #### Others
-* Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. ICDE2023.  (CCF A).
+* Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. ICDE2023.  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
