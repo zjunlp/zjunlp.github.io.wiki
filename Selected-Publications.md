@@ -12,11 +12,11 @@
     - [Model/Knowledge Editing with LLM](#)
     - [Knowledge Injection in Pretrained Language Models](#Knowledge-Injection-in-Pretrained-Language-Models)
     - [Structure Knowledge Pretraining](#Structure-Knowledge-Pretraining)  
-    - [Protein Pretraining](#Protein-Pretraining)
+    - [Protein Pretrained Language Model](#Protein-Pretrained-Language-Model)
 
 - [Application Papers](#Application-Papers)
     - [Molecular Deep Models](#Molecular-Deep-Models)
-    - [Protein Pretraining](#Protein-Pretraining)
+    - [Protein Pretrained Language Model](#Protein-Pretrained-Language-Model)
     - [AI for Single Cell](#AI-for-Single-Cell)
     - [e-Commerce](#Business-Knowledge-Graphs)
     - [Others](#Others)
@@ -165,7 +165,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 
 [🔝](#)
 
-#### Protein Pretraining
+#### Protein Pretrained Language Model
 * Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/forum?id=XGagtiJ8XC&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2023%2FConference%2FAuthors%23your-submissions)). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`arxiv`](https://arxiv.org/abs/2201.11147) | [`Code`](https://github.com/zjunlp/OntoProtein) | [`Model`](https://www.huggingface.co/zjunlp/OntoProtein)
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
