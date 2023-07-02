@@ -15,11 +15,11 @@
     - [Protein Pretraining](#Protein-Pretraining)
 
 - [Application Papers](#Application-Papers)
-  - [Protein Pretraining](#Protein-Pretraining)
-  - [Molecular Deep Models](#Molecular-Deep-Models)
-  - [AI for Single Cell](#AI-for-Single-Cell)
-  - [e-Commerce](#Business-Knowledge-Graphs)
-  - [Others](#Others)
+    - [Protein Pretraining](#Protein-Pretraining)
+    - [Molecular Deep Models](#Molecular-Deep-Models)
+    - [AI for Single Cell](#AI-for-Single-Cell)
+    - [e-Commerce](#Business-Knowledge-Graphs)
+    - [Others](#Others)
 
 ## Survey Papers 
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
