@@ -10,7 +10,7 @@
   - [Pretrained Language Models](#Pretrained-Language-Models)
     - [Prompt Learning & Instruction-tuning](#Prompt-Learning--Instruction-tuning)
     - [Model/Knowledge Editing with LLM](#)
-    - [Knowledge Injection in Pretrained Language Models](#Knowledge-Injection-in-Pretrained-Language-Models)
+    - [Knowledge Injection in LLM](#Knowledge-Injection-in-LLM)
     - [Structure Knowledge Pretraining](#Structure-Knowledge-Pretraining)  
     - [Protein Pretrained Language Model](#Protein-Pretrained-Language-Model)
 
@@ -133,7 +133,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 
 [🔝](#)
 
-#### Knowledge Injection in Pretrained Language Models
+#### Knowledge Injection in LLM
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022. <br>
