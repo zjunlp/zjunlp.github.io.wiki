@@ -9,8 +9,9 @@
     - [KG-augmented Deep Models](#KG-augmented-Deep-Models)
   - [Pretrained Language Models](#Pretrained-Language-Models)
     - [Prompt Learning & Instruction-tuning](#Prompt-Learning--Instruction-tuning)
-    - [Knowledge Injection & Structure Knowledge Pretraining](#Knowledge-Injection--Structure-Knowledge-Pretraining)
-    - [Model Editing](#)
+    - [Model/Knowledge Editing with LLM](#)
+    - [Knowledge Injection in Pretrained Language Models](#Knowledge-Injection-in-Pretrained-Language-Models)
+    - [Structure Knowledge Pretraining](#Structure-Knowledge-Pretraining)  
     - [Protein Pretraining](#Protein-Pretraining)
 
 - [Application Papers](#Application-Papers)
@@ -129,12 +130,19 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
-#### Knowledge Injection & Structure Knowledge Pretraining
-* Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
+
+#### Knowledge Injection in Pretrained Language Models
+* Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Ningyu Zhang, Shumin Deng, Luoqiu Li, Huajun Chen*. Drop Redundant Shrink Irrelevant: Selective Knowledge Injection for Language Model Pretrain. IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Ningyu Zhang, Shumin Deng, Luoqiu Li, Huajun Chen*. Drop Redundant Shrink Irrelevant: Selective Knowledge Injection for Language Model Pretrain. IJCAI2021. <br>
+
+#### Structure Knowledge Pretraining
+* Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Ganqiang Ye, Wei Zhang, Huajun Chen*. Billion-scale Pre-trained E-commerce Knowledge Graph Model. ICDE2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
