@@ -134,10 +134,12 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [🔝](#)
 
 #### Knowledge Injection in LLM
+* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
+[`Code`](https://github.com/HICAI-ZJU/KANO) | [`Model`](https://www.huggingface.co/zjunlp/zhixi-13b-lora)
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022. <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
+[`arxiv`](https://arxiv.org/abs/2201.11147) | [`Code`](https://github.com/zjunlp/OntoProtein) | [`Model`](https://www.huggingface.co/zjunlp/OntoProtein)
 * Ningyu Zhang, Shumin Deng, Luoqiu Li, Huajun Chen*. Drop Redundant Shrink Irrelevant: Selective Knowledge Injection for Language Model Pretrain. IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
