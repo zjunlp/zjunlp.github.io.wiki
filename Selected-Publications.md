@@ -1,7 +1,7 @@
 # Table of Contents
-- [Survey Papers](#Survey-Papers)
-- [Tool & Resource Papers](#Tool--Resource-Papers)
-- [Research Papers](#Research-Papers)
+- [Survey Papers](#survey-papers)
+- [Tool & Resource Papers](#Tool--resource-papers)
+- [Research Papers](#research-papers)
   - [Knowledge Graphs](#Knowledge-Graphs)
     - [Extraction & KG Construction](#Extraction--KG-Construction)
     - [Representation & KG Embedding](#Representation--KG-Embedding)
