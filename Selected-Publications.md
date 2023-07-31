@@ -81,9 +81,7 @@
 * Dongfang Lou, Zhilin Liao, Ningyu Zhang and Huajun Chen*. [MLBiNet: A Cross-Sentence Collective Event Detection Network](https://arxiv.org/abs/2105.09458). ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hengyi Zheng, Rui Wen, Xi Chen, Yifan Yang, Yunyan Zhang, Ziheng Zhang, Ningyu Zhang, Bin Qin, Ming Xu, Yefeng Zheng*. [PRGC: Potential Relation and Global Correspondence Based Joint Relational Triple Extraction](https://arxiv.org/abs/2106.09895). ACL2021 main conference. <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Ningyu Zhang, Qianghuai Jia, Shumin Deng, Xiang Chen, Hongbin Ye, Hui Chen, Huaixiao Tou, Gang Huang, Zhao Wang, Nengwei Hua, Huajun Chen*. [AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba]. ACL2021 main conference. <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)(https://dl.acm.org/doi/abs/10.1145/3447548.3467057). 
+[`arxiv`](#) | [`Code`](#) | [`Model`](#) 
 * Ningyu Zhang, Shumin Deng, Xu Cheng, Xi Chen, Yichi Zhang, Wei Zhang, Huajun Chen*. [Drop Redundant, Shrink Irrelevant: Selective Knowledge Injection for Language Pretraining](https://www.ijcai.org/proceedings/2021/0552.pdf).  IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Huajun Chen*.  [Document-level Relation Extraction as Semantic Segmentation](https://arxiv.org/abs/2106.03618). IJCAI2021. <br>
