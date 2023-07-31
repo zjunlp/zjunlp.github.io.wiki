@@ -75,6 +75,10 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 
 [🔝](#)
 #### Representation & KG Embedding
+* Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song, Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
+[`arxiv`](https://arxiv.org/abs/2212.14454) | [`Code`](https://github.com/zjukg/MEAformer) | [`Model`](https://github.com/zjukg/MEAformer)
+* Zhuo Chen, Lingbing Guo, Yin Fang, Yichi Zhang, Jiaoyan Chen, Jeff Z. Pan, Yangning Li, Huajun Chen, Wen Zhang*. Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment. 22th International Semantic Web Conference. ISWC2023. <br> 
+[`arxiv`](https://github.com/zjukg/UMAEA) | [`Code`](https://github.com/zjukg/UMAEA) | [`Model`](https://github.com/zjukg/UMAEA)
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Lei Li, Shumin Deng, Chuanqi Tan, Changliang Xu, Fei Huang, Luo Si and Huajun Chen*. Hybrid Transformer with Multi-level Fusion for Multimodal Knowledge Graph Completion. The 45th International ACM Conference on Research and Development in Information Retrieval. SIGIR2022 <br>
@@ -102,6 +106,8 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yuxia Geng,Jiaoyan Chen,Wen Zhang,Jeff Z. Pan, Mingyang Chen,Song Jiang, Huajun Chen*. [Relational Message Passing for Fully Inductive Knowledge Graph Completion](https://arxiv.org/abs/2210.03994). **International Conference On Data Engineering(ICDE)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. 39th International Conference on Data Engineering. ICDE2023.  <br>
+[`arxiv`](https://arxiv.org/abs/2210.11298) | [`Code`](https://github.com/hackerchenzhuo/KTeleBERT) | [`Model`](https://github.com/hackerchenzhuo/KTeleBERT)
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022)  <br>
@@ -111,15 +117,16 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 
 [🔝](#)
 #### KG-augmented Deep Models
-* Zhuo Chen,Yufeng Huang,Jiaoyan Chen,Yuxia Geng,Wen Zhang, Yin Fang,Jeff Z. Pan, Huajun Chen*. DUET: Cross-modal Semantic Grounding for Contrastive Zero-shot Learning. Thirty-Seventh AAAI Conference on Artificial Intelligence.  AAAI2023 <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Zhuo Chen, Yufeng Huang, Jiaoyan Chen, Yuxia Geng, Wen Zhang, Yin Fang, Jeff Z. Pan, Huajun Chen*. DUET: Cross-modal Semantic Grounding for Contrastive Zero-shot Learning. Thirty-Seventh AAAI Conference on Artificial Intelligence.  AAAI2023 <br>
+[`arxiv`](https://arxiv.org/abs/2207.01328) | [`Code`](https://github.com/zjukg/DUET) | [`Model`](https://github.com/zjukg/DUET)
 * Yuxia Geng，Jiaoyan Chen，Wen Zhang，Zhuo Chen，Jeff Z. Pan，Feiyu Xiong，Huajun Chen*. Disentangled Ontology Embedding for Zero-shot Learning. KDD2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yuxia Geng, Jiaoyan Chen, Zhuo Chen, Jeff Z. Pan, Zhiquan Ye, Zonggang Yuan, Yantao Jia and Huajun Chen*. OntoZSL: Ontology-enhanced Zero-shot Learning. TheWebConference. WWW2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-
+* Zhuo Chen, Jiaoyan Chen, Yuxia Geng, Jeff Z. Pan, Zonggang Yuan and Huajun Chen*. Zero-shot Visual Question Answering using Knowledge Graph. 20th International Semantic Web Conference. ISWC2021. <br>
+[`arxiv`](https://arxiv.org/abs/2107.05348) | [`Code`](https://github.com/China-UK-ZSL/ZS-F-VQA) | [`Model`](https://github.com/China-UK-ZSL/ZS-F-VQA)
 [🔝](#)
 
 ### Pretrained Language Models
@@ -148,6 +155,8 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [🔝](#)
 
 #### Structure Knowledge Pretraining
+* Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. 39th International Conference on Data Engineering. ICDE2023.  <br>
+[`arxiv`](https://arxiv.org/abs/2210.11298) | [`Code`](https://github.com/hackerchenzhuo/KTeleBERT) | [`Model`](https://github.com/hackerchenzhuo/KTeleBERT)
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Ganqiang Ye, Wei Zhang, Huajun Chen*. Billion-scale Pre-trained E-commerce Knowledge Graph Model. ICDE2021. <br>
@@ -202,5 +211,5 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [🔝](#)
 
 #### Others
-* Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. ICDE2023.  <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. 39th International Conference on Data Engineering. ICDE2023.  <br>
+[`arxiv`](https://arxiv.org/abs/2210.11298) | [`Code`](https://github.com/hackerchenzhuo/KTeleBERT) | [`Model`](https://github.com/hackerchenzhuo/KTeleBERT)
