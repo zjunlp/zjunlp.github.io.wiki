@@ -88,9 +88,9 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Huajun Chen*.  [Document-level Relation Extraction as Semantic Segmentation](https://arxiv.org/abs/2106.03618). IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction with Generative Transformer. AAAI2021. <br>
+* Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. [Contrastive Triple Extraction with Generative Transformer](https://ojs.aaai.org/index.php/AAAI/article/view/17677). AAAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Zhiquan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
+* Zhiquan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  [Zero-shot text classification via reinforced self-training](https://aclanthology.org/2020.acl-main.272/). ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
