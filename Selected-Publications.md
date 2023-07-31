@@ -101,8 +101,6 @@
 [`arxiv`](https://github.com/zjukg/UMAEA) | [`Code`](https://github.com/zjukg/UMAEA) | [`Model`](https://github.com/zjukg/UMAEA)
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Xiang Chen, Ningyu Zhang, Lei Li, Shumin Deng, Chuanqi Tan, Changliang Xu, Fei Huang, Luo Si and Huajun Chen*. Hybrid Transformer with Multi-level Fusion for Multimodal Knowledge Graph Completion. The 45th International ACM Conference on Research and Development in Information Retrieval. SIGIR2022 <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, Huajun Chen*. Federated Knowledge Graph Completion via Embedding-Contrastive Learning. Knowledge-Based Systems. <br>
