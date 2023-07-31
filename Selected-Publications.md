@@ -68,16 +68,16 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Huajun Chen*.  Document-level Relation Extraction as Semantic Segmentation. IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction with Generative Transformer. AAAI2021. <br>
+* Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction with Generative Transformer. AAAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhiyuan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
 #### Representation & KG Embedding
-* Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song, Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
+* Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song and Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2212.14454) | [`Code`](https://github.com/zjukg/MEAformer) | [`Model`](https://github.com/zjukg/MEAformer)
-* Zhuo Chen, Lingbing Guo, Yin Fang, Yichi Zhang, Jiaoyan Chen, Jeff Z. Pan, Yangning Li, Huajun Chen, Wen Zhang*. Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment. 22th International Semantic Web Conference. ISWC2023. <br> 
+* Zhuo Chen, Lingbing Guo, Yin Fang, Yichi Zhang, Jiaoyan Chen, Jeff Z. Pan, Yangning Li, Huajun Chen and Wen Zhang*. Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment. 22th International Semantic Web Conference. ISWC2023. <br> 
 [`arxiv`](https://github.com/zjukg/UMAEA) | [`Code`](https://github.com/zjukg/UMAEA) | [`Model`](https://github.com/zjukg/UMAEA)
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
