@@ -106,7 +106,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022)  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Zezhong Xu, Peng Ye, Juan Li, Huajun Chen, Wen Zhang*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://www.sciencedirect.com/science/article/pii/S0950705123004367?dgcid=author). **Knowledge-based Systems**. 2023. <br> 
+* Zezhong Xu, Peng Ye, Juan Li, Huajun Chen, Wen Zhang*. [Differentiable learning of rules with constants in knowledge graph](https://www.sciencedirect.com/science/article/pii/S0950705123004367?dgcid=author). **Knowledge-based Systems**. 2023. <br> 
 [`arxiv`]() | [`Code`](https://github.com/yep96/Educe) | [`Model`](#)
 
 [🔝](#)
