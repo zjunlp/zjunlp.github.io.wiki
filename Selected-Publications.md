@@ -56,8 +56,6 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xin Xu, Xiang Chen, Ningyu Zhang, Xin Xie, Xi Chen, Huajun Chen*. [Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study](https://arxiv.org/abs/2210.10678). EMNLP 2022 Findings. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Hongbin Ye, Ningyu Zhang, Hui Chen, Huajun Chen*. [Generative Knowledge Graph Construction: A Review](https://arxiv.org/abs/2210.12714). EMNLP 2022. <br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiaozhuan Liang, Ningyu Zhang, Siyuan Cheng, Zhenru Zhang, Chuanqi Tan, Huajun Chen*. [Contrastive Demonstration Tuning for Pre-trained Language Models](https://arxiv.org/abs/2204.04392). EMNLP 2023 Findings. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Zhen Bi, Shumin Deng, Fei Huang, Huajun Chen*. Learning to Ask for Data-Efficient Event Argument Extraction. AAAI2022. <br>
