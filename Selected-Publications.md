@@ -95,7 +95,7 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [🔝](#)
 #### Reasoning & KG Pretrainig
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+[`arxiv`](https://arxiv.org/abs/2209.08779) | [`Code`](https://github.com/zjukg/ENeSy) | [`Model`](#)
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
@@ -106,6 +106,8 @@ Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022)  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Zezhong Xu, Peng Ye, Juan Li, Huajun Chen, Wen Zhang*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://www.sciencedirect.com/science/article/pii/S0950705123004367?dgcid=author). **Knowledge-based Systems**. 2023. <br> 
+[`arxiv`]() | [`Code`](https://github.com/yep96/Educe) | [`Model`](#)
 
 [🔝](#)
 #### KG-augmented Deep Models
