@@ -50,27 +50,49 @@
 #### Extraction & KG Construction
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **Special Interest Group on Information Retrieval (SIGIR)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Xiang Chen, Lei Li, Shuofei Qiao, Ningyu Zhang, Chuanqi Tan, Yong Jiang, Fei Huang, Huajun Chen*. One Model for All Domains: Collaborative Domain-Prefix Tuning for Cross-Domain NER. IJCAI2023. <br>
+* Xiang Chen, Lei Li, Shuofei Qiao, Ningyu Zhang, Chuanqi Tan, Yong Jiang, Fei Huang, Huajun Chen*. [One Model for All Domains: Collaborative Domain-Prefix Tuning for Cross-Domain NER](https://arxiv.org/pdf/2301.10410.pdf). IJCAI2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Hongbin Ye, Ningyu Zhang, Zhen Bi, Shumin Deng, Fei Huang, Huajun Chen. Learning to Ask for Data-Efficient Event Argument Extraction. AAAI2022. <br>
+* Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). ICLR 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022.<br>
+* Xin Xu, Xiang Chen, Ningyu Zhang, Xin Xie, Xi Chen, Huajun Chen*. [Towards Realistic Low-resource Relation Extraction: A Benchmark with Empirical Baseline Study](https://arxiv.org/abs/2210.10678). EMNLP 2022 Findings. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Luoqiu Li, Xiang Chen, Ningyu Zhang, and Huajun Chen*. On Robustness and Bias Analysis of BERT-based Relation Extraction.  China Conference on Knowledge Graph and Semantic Computing. CCKS2021.  (Best Paper Award) <br>
+* Hongbin Ye, Ningyu Zhang, Hui Chen, Huajun Chen*. [Generative Knowledge Graph Construction: A Review](https://arxiv.org/abs/2210.12714). EMNLP 2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Shumin Deng, Ningyu Zhang, Fei Huang and Huajun Chen*.  Low-resource Extraction with Knowledge-ware Pairwise Prototype Learning. Knowledge-Based Systems. 2021.<br>
+* Xiaozhuan Liang, Ningyu Zhang, Siyuan Cheng, Zhenru Zhang, Chuanqi Tan, Huajun Chen*. [Contrastive Demonstration Tuning for Pre-trained Language Models](https://arxiv.org/abs/2204.04392). EMNLP 2023 Findings. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Ningyu Zhang, Shumin Deng, Wei Zhang,Huajun Chen*. Robust Triple Extraction with Cascade Bidirectional Capsule Network. Expert Systems With Applications <br>
+* Hongbin Ye, Ningyu Zhang, Zhen Bi, Shumin Deng, Fei Huang, Huajun Chen*. Learning to Ask for Data-Efficient Event Argument Extraction. AAAI2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Ningyu Zhang, Hongbin Ye, Shumin Deng,Huajun Chen*. Contrastive Information Extraction with Generative Transformer. IEEE/ACM Transactions on Audio, Speech and Language Processing. 2021<br>
+* Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/97011c648eda678424f9292dadeae72e-Abstract-Conference.html). Neurips 2022 (Spotlight). <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Dongfang Lou, Zhilin Liao, Ningyu Zhang and Huajun Chen*. MLBiNet: A Cross-Sentence Collective Event Detection Network. ACL2021 main conference. <br>
+* Xiang Chen, Ningyu Zhang, Lei Li, Shumin Deng, Chuanqi Tan, Changliang Xu, Fei Huang, Luo Si, Huajun Chen*. [Hybrid Transformer with Multi-level Fusion for Multimodal Knowledge Graph Completion](https://dl.acm.org/doi/abs/10.1145/3477495.3531992). <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Xiang Chen, Ningyu Zhang, Huajun Chen*.  Document-level Relation Extraction as Semantic Segmentation. IJCAI2021. <br>
+* Xiang Chen, Lei Li, Ningyu Zhang, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Relation Extraction as Open-book Examination: Retrieval-enhanced Prompt Tuning](https://dl.acm.org/doi/abs/10.1145/3477495.3531746). <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Ningyu Zhang, Luoqiu Li, Xiang Chen, Shumin Deng, Zhen Bi, Chuanqi Tan, Fei Huang, Huajun Chen*. [Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners](https://arxiv.org/abs/2108.13161). <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*.[KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction](https://dl.acm.org/doi/abs/10.1145/3485447.3511998). TheWebConference. WWW2022.<br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Luoqiu Li, Xiang Chen, Ningyu Zhang, and Huajun Chen*. [On Robustness and Bias Analysis of BERT-based Relation Extraction](https://link.springer.com/chapter/10.1007/978-981-16-6471-7_4). CCKS2021.  (Best Paper Award) <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Shumin Deng, Ningyu Zhang, Fei Huang and Huajun Chen*.  [Low-resource extraction with knowledge-aware pairwise prototype learning](https://www.sciencedirect.com/science/article/pii/S0950705121008467). Knowledge-Based Systems. 2021.<br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Ningyu Zhang, Shumin Deng, Wei Zhang,Huajun Chen*. [Robust Triple Extraction with Cascade Bidirectional Capsule Network](https://www.sciencedirect.com/science/article/pii/S095741742101174X). Expert Systems With Applications <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Ningyu Zhang, Hongbin Ye, Shumin Deng,Huajun Chen*. [Contrastive Information Extraction with Generative Transformer](https://ieeexplore.ieee.org/abstract/document/9537684/). IEEE/ACM Transactions on Audio, Speech and Language Processing. 2021<br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Dongfang Lou, Zhilin Liao, Ningyu Zhang and Huajun Chen*. [MLBiNet: A Cross-Sentence Collective Event Detection Network](https://arxiv.org/abs/2105.09458). ACL2021 main conference. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Hengyi Zheng, Rui Wen, Xi Chen, Yifan Yang, Yunyan Zhang, Ziheng Zhang, Ningyu Zhang, Bin Qin, Ming Xu, Yefeng Zheng*. [PRGC: Potential Relation and Global Correspondence Based Joint Relational Triple Extraction](https://arxiv.org/abs/2106.09895). ACL2021 main conference. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Ningyu Zhang, Qianghuai Jia, Shumin Deng, Xiang Chen, Hongbin Ye, Hui Chen, Huaixiao Tou, Gang Huang, Zhao Wang, Nengwei Hua, Huajun Chen*. [AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba]. ACL2021 main conference. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)(https://dl.acm.org/doi/abs/10.1145/3447548.3467057). 
+* Ningyu Zhang, Shumin Deng, Xu Cheng, Xi Chen, Yichi Zhang, Wei Zhang, Huajun Chen*. [Drop Redundant, Shrink Irrelevant: Selective Knowledge Injection for Language Pretraining](https://www.ijcai.org/proceedings/2021/0552.pdf).  IJCAI2021. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Xiang Chen, Ningyu Zhang, Huajun Chen*.  [Document-level Relation Extraction as Semantic Segmentation](https://arxiv.org/abs/2106.03618). IJCAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Fei Huang, Huajun Chen*. Contrastive Triple Extraction with Generative Transformer. AAAI2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Zhiyuan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
+* Zhiquan Ye, Yuxia Geng, Jiaoyan Chen, Jinmin Chen, Huajun Chen*.  Zero-shot Text Classification via Reinforced Self-training.  Annual Conference of the Association for Computational Linguistics. ACL2021 main conference. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
