@@ -137,6 +137,8 @@
 [`arxiv`](https://arxiv.org/abs/2207.01328) | [`Code`](https://github.com/zjukg/DUET) | [`Model`](https://github.com/zjukg/DUET)
 * Yuxia Geng，Jiaoyan Chen，Wen Zhang，Zhuo Chen，Jeff Z. Pan，Feiyu Xiong，Huajun Chen*. Disentangled Ontology Embedding for Zero-shot Learning. KDD2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Zhuo Chen, Yufeng Huang, Jiaoyan Chen, Yuxia Geng, Yin Fang, Jeff Pan, Ningyu Zhang, Wen Zhang*. LaKo: Knowledge-driven Visual Question Answering via Late Knowledge-to-Text Injection. 11th International Joint Conference On Knowledge Graphs. IJCKG 2022 (Best Application Paper). <br>
+[`arxiv`](https://arxiv.org/abs/2207.12888) | [`Code`](https://github.com/hackerchenzhuo/LaKo) | [`Model`](https://github.com/hackerchenzhuo/LaKo)
 * Yushan Zhu,Huaixiao Zhao,Wen Zhang, Huajun Chen*. Knowledge Perceived Multi-modal Pretraining in E-commerce . ACM Multimedia Conference 2021. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yuxia Geng, Jiaoyan Chen, Zhuo Chen, Jeff Z. Pan, Zhiquan Ye, Zonggang Yuan, Yantao Jia and Huajun Chen*. OntoZSL: Ontology-enhanced Zero-shot Learning. TheWebConference. WWW2021. <br>
@@ -155,7 +157,8 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-
+* Zhuo Chen, Yufeng Huang, Jiaoyan Chen, Yuxia Geng, Yin Fang, Jeff Pan, Ningyu Zhang, Wen Zhang*. LaKo: Knowledge-driven Visual Question Answering via Late Knowledge-to-Text Injection. 11th International Joint Conference On Knowledge Graphs. IJCKG 2022 (Best Application Paper). <br>
+[`arxiv`](https://arxiv.org/abs/2207.12888) | [`Code`](https://github.com/hackerchenzhuo/LaKo) | [`Model`](https://github.com/hackerchenzhuo/LaKo)
 [🔝](#)
 
 #### Knowledge Injection in LLM
