@@ -96,7 +96,7 @@
 * Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song and Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2212.14454) | [`Code`](https://github.com/zjukg/MEAformer) | [`Model`](https://github.com/zjukg/MEAformer)
 * Zhuo Chen, Lingbing Guo, Yin Fang, Yichi Zhang, Jiaoyan Chen, Jeff Z. Pan, Yangning Li, Huajun Chen and Wen Zhang*. Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment. 22th International Semantic Web Conference. ISWC2023. <br> 
-[`arxiv`](https://github.com/zjukg/UMAEA) | [`Code`](https://github.com/zjukg/UMAEA) | [`Model`](https://github.com/zjukg/UMAEA)
+[`arxiv`](https://arxiv.org/abs/2307.16210) | [`Code`](https://github.com/zjukg/UMAEA) | [`Model`](https://github.com/zjukg/UMAEA)
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
