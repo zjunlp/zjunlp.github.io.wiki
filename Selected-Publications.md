@@ -169,7 +169,7 @@
 #### Model/Knowledge Editing with LLM
 * Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang*. Can We Edit Multimodal Large Language Models? EMNLP2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang*. Editing Large Language Models: Problems, Methods, and Opportunities. EMNLP2023. <br>
+* Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang*. [Editing Large Language Models: Problems, Methods, and Opportunities](https://arxiv.org/abs/2305.13172). EMNLP2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
