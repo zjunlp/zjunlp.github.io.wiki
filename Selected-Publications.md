@@ -48,6 +48,8 @@
 ## Research Papers
 ### Knowledge Graphs
 #### Extraction & KG Construction
+* Hongbin Ye, Honghao Gui, Xin Xu, Huajun Chen, Ningyu Zhang*. [Schema-adaptable Knowledge Graph Construction](https://arxiv.org/abs/2305.08703). EMNLP 2023 Finding. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **Special Interest Group on Information Retrieval (SIGIR)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Xiang Chen, Lei Li, Shuofei Qiao, Ningyu Zhang, Chuanqi Tan, Yong Jiang, Fei Huang, Huajun Chen*. [One Model for All Domains: Collaborative Domain-Prefix Tuning for Cross-Domain NER](https://arxiv.org/pdf/2301.10410.pdf). IJCAI2023. <br>
