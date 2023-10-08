@@ -173,6 +173,8 @@
 [🔝](#)
 
 #### Knowledge Injection in LLM
+* Yunzhi Yao, Peng Wang, Shengyu Mao, Chuanqi Tan, Fei Huang, Huajun Chen, Ningyu Zhang*. Knowledge Rumination for Pre-trained Language Models. EMNLP 2023.. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
