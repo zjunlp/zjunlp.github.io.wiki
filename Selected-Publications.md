@@ -9,7 +9,7 @@
     - [KG-augmented Deep Models](#kg-augmented-deep-models)
   - [Pretrained Language Models](#pretrained-language-models)
     - [Prompt Learning & Instruction-tuning](#prompt-learning--instruction-tuning)
-    - [Model/Knowledge Editing with LLM](#)
+    - [Model/Knowledge Editing with LLM](#Model/Knowledge Editing with LLM)
     - [Knowledge Injection in LLM](#knowledge-injection-in-llm)
     - [Structure Knowledge Pretraining](#structure-knowledge-pretraining)  
     - [Protein Pretrained Language Model](#protein-pretrained-language-model)
@@ -162,7 +162,9 @@
 * Zhuo Chen, Yufeng Huang, Jiaoyan Chen, Yuxia Geng, Yin Fang, Jeff Pan, Ningyu Zhang, Wen Zhang*. LaKo: Knowledge-driven Visual Question Answering via Late Knowledge-to-Text Injection. 11th International Joint Conference On Knowledge Graphs. IJCKG 2022 (Best Application Paper). <br>
 [`arxiv`](https://arxiv.org/abs/2207.12888) | [`Code`](https://github.com/hackerchenzhuo/LaKo) | [`Model`](https://github.com/hackerchenzhuo/LaKo)
 [🔝](#)
+#### Model/Knowledge Editing with LLM
 
+[🔝](#)
 #### Knowledge Injection in LLM
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
