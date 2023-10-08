@@ -165,7 +165,10 @@
 [`arxiv`](https://arxiv.org/abs/2207.12888) | [`Code`](https://github.com/hackerchenzhuo/LaKo) | [`Model`](https://github.com/hackerchenzhuo/LaKo)
 [🔝](#)
 #### Model/Knowledge Editing with LLM
-
+* Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang. Can We Edit Multimodal Large Language Models? EMNLP2023. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang. Editing Large Language Models: Problems, Methods, and Opportunities. EMNLP2023. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 [🔝](#)
 #### Knowledge Injection in LLM
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
