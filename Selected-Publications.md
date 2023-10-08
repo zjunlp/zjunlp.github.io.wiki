@@ -93,6 +93,8 @@
 
 [🔝](#)
 #### Representation & KG Embedding
+* Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
+[`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`]() | [`Model`]()
 * Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song and Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2212.14454) | [`Code`](https://github.com/zjukg/MEAformer) | [`Model`](https://github.com/zjukg/MEAformer)
 * Zhuo Chen, Lingbing Guo, Yin Fang, Yichi Zhang, Jiaoyan Chen, Jeff Z. Pan, Yangning Li, Huajun Chen and Wen Zhang*. Rethinking Uncertainly Missing and Ambiguous Visual Modality in Multi-Modal Entity Alignment. 22th International Semantic Web Conference. ISWC2023. <br> 
@@ -190,6 +192,8 @@
 ## Application Papers
 
 #### Molecular Deep Models
+* Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
+[`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`]() | [`Model`]()
 * Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
 [`Code`](https://github.com/HICAI-ZJU/KANO) | [`Model`](https://www.huggingface.co/zjunlp/zhixi-13b-lora)
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. **International Joint Conference on Artificial Intelligenc(IJCAI)**. 2023. <br>
