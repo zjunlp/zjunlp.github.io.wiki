@@ -203,6 +203,7 @@
 #### Molecular Deep Models
 * Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`]() | [`Model`]()
+* Xiang Zhuang, Qiang Zhang, Keyan Ding, Yatao Bian, Xiao Wang, Jingsong Lv, Hongyang Chen, Huajun Chen. [Learning Invariant Molecular Representation in Latent Discrete Space](). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> [`arxiv`]() | [`Code`]()
 * Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
 [`Code`](https://github.com/HICAI-ZJU/KANO) | [`Model`](https://www.huggingface.co/zjunlp/zhixi-13b-lora)
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. **International Joint Conference on Artificial Intelligenc(IJCAI)**. 2023. <br>
