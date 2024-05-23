@@ -12,10 +12,9 @@
     - [Model/Knowledge Editing with LLM](#modelknowledge-editing-with-llm)
     - [Knowledge Injection in LLM](#knowledge-injection-in-llm)
     - [Structure Knowledge Pretraining](#structure-knowledge-pretraining)  
-    - [Protein Pretrained Language Model](#protein-pretrained-language-model)
 
 - [Application Papers](#application-papers)
-    - [Molecular Deep Models](#molecular-deep-models)
+    - [AI for Molecular](#molecular-deep-models)
     - [Protein Pretrained Language Model](#protein-pretrained-language-model)
     - [AI for Single Cell](#ai-for-single-cell)
     - [e-Commerce](#business-knowledge-graphs)
