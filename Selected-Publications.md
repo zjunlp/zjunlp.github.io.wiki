@@ -5,7 +5,7 @@
   - [Knowledge Graphs](#knowledge-graphs)
     - [Extraction & KG Construction](#extraction--kg-construction)
     - [Representation & KG Embedding](#representation--kg-embedding)
-    - [Reasoning & KG Pretrainig](#reasoning--kg-pretraining)
+    - [Reasoning & KG Pretrainig](#reasoning--kg-pretrainig)
     - [KG-augmented Deep Models](#kg-augmented-deep-models)
     - [Multi-Modal Knowledge Graphs](#multi-modal-knowledge-graphs)
   - [Large Language Models](#large-language-models)
