@@ -12,15 +12,15 @@
     - [Prompt Learning & Instruction-tuning](#prompt-learning--instruction-tuning)
     - [Model/Knowledge Editing with LLM](#modelknowledge-editing-with-llm)
     - [Hallucination Detection and Mitigation](#hallucination-detection-and-mitigation)
-    - [Knowledge Augmentation in LLM](#knowledge-augmentation -in-llm)
+    - [Knowledge Augmentation in LLM](#knowledge-augmentation-in-llm)
     - [Structure Knowledge Pretraining](#structure-knowledge-pretraining)  
     - [Tools and AI Agents](#tools-and-AI-Agents)
-  -[AI for Science]
+  - [AI for Science]
     - [AI for Molecular](#ai-for-molecular)
     - [AI for Protein](#ai-for-protein)
     - [AI for Cell](#ai-for-cell)
     - [AI for Materials](#ai-for-materials)
-  -[Other Application Papers](#other-application-papers)
+  - [Other Application Papers](#other-application-papers)
 
 ## Survey Papers 
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
