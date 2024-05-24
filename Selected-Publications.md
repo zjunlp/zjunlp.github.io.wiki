@@ -7,18 +7,20 @@
     - [Representation & KG Embedding](#representation--kg-embedding)
     - [Reasoning & KG Pretrainig](#reasoning--kg-pretraining)
     - [KG-augmented Deep Models](#kg-augmented-deep-models)
-  - [Pretrained Language Models](#pretrained-language-models)
+    - [Multi-Modal Knowledge Graphs](#multi-modal-knowledge-graphs)
+  - [Large Language Models](#large-language-models)
     - [Prompt Learning & Instruction-tuning](#prompt-learning--instruction-tuning)
     - [Model/Knowledge Editing with LLM](#modelknowledge-editing-with-llm)
-    - [Knowledge Injection in LLM](#knowledge-injection-in-llm)
+    - [Hallucination Detection and Mitigation](#hallucination-detection-and-mitigation)
+    - [Knowledge Augmentation in LLM](#knowledge-augmentation -in-llm)
     - [Structure Knowledge Pretraining](#structure-knowledge-pretraining)  
-
-- [Application Papers](#application-papers)
-    - [AI for Molecular](#molecular-deep-models)
-    - [Protein Pretrained Language Model](#protein-pretrained-language-model)
-    - [AI for Single Cell](#ai-for-single-cell)
-    - [e-Commerce](#business-knowledge-graphs)
-    - [Others](#others)
+    - [Tools and AI Agents](#tools-and-AI-Agents)
+  -[AI for Science]
+    - [AI for Molecular](#ai-for-molecular)
+    - [AI for Protein](#ai-for-protein)
+    - [AI for Cell](#ai-for-cell)
+    - [AI for Materials](#ai-for-materials)
+  -[Other Application Papers](#other-application-papers)
 
 ## Survey Papers 
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
