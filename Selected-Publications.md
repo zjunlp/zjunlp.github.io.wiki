@@ -15,7 +15,7 @@
     - [Knowledge Augmentation in LLM](#knowledge-augmentation-in-llm)
     - [Structure Knowledge Pretraining](#structure-knowledge-pretraining)  
     - [Tools and AI Agents](#tools-and-AI-Agents)
-  - [AI for Science]
+  - [AI for Sciences](#ai-for-sciences)
     - [AI for Molecular](#ai-for-molecular)
     - [AI for Protein](#ai-for-protein)
     - [AI for Cell](#ai-for-cell)
@@ -154,7 +154,11 @@
 [`arxiv`](https://arxiv.org/abs/2107.05348) | [`Code`](https://github.com/China-UK-ZSL/ZS-F-VQA) | [`Model`](https://github.com/China-UK-ZSL/ZS-F-VQA)
 [🔝](#)
 
-### Pretrained Language Models
+#### Multi-Modal Knowledge Graphs
+
+[🔝](#)
+
+### Large Language Models
 #### Prompt Learning & Instruction-tuning
 * Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://arxiv.org/abs/2205.14704). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#) 
@@ -167,6 +171,7 @@
 * Zhuo Chen, Yufeng Huang, Jiaoyan Chen, Yuxia Geng, Yin Fang, Jeff Pan, Ningyu Zhang, Wen Zhang*. LaKo: Knowledge-driven Visual Question Answering via Late Knowledge-to-Text Injection. 11th International Joint Conference On Knowledge Graphs. IJCKG 2022 (Best Application Paper). <br>
 [`arxiv`](https://arxiv.org/abs/2207.12888) | [`Code`](https://github.com/hackerchenzhuo/LaKo) | [`Model`](https://github.com/hackerchenzhuo/LaKo)
 [🔝](#)
+
 #### Model/Knowledge Editing with LLM
 * Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang*. Can We Edit Multimodal Large Language Models? EMNLP2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -175,7 +180,11 @@
 
 [🔝](#)
 
-#### Knowledge Injection in LLM
+#### Hallucination Detection and Mitigation
+
+[🔝](#)
+
+#### Knowledge Augmentation in LLM
 * Yunzhi Yao, Peng Wang, Shengyu Mao, Chuanqi Tan, Fei Huang, Huajun Chen, Ningyu Zhang*. [Knowledge Rumination for Pre-trained Language Models](https://arxiv.org/abs/2305.08732). EMNLP 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
@@ -199,9 +208,12 @@
 
 [🔝](#)
 
-## Application Papers
+#### Tools and AI Agents
 
-#### Molecular Deep Models
+[🔝](#)
+
+### AI for Sciences
+#### AI for Molecular
 * Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`]() | [`Model`]()
 * Xiang Zhuang, Qiang Zhang, Keyan Ding, Yatao Bian, Xiao Wang, Jingsong Lv, Hongyang Chen, Huajun Chen. [Learning Invariant Molecular Representation in Latent Discrete Space](). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> [`arxiv`]() | [`Code`]()
@@ -214,7 +226,7 @@
 
 [🔝](#)
 
-#### Protein Pretrained Language Model
+#### AI for Protein
 * Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/forum?id=XGagtiJ8XC&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2023%2FConference%2FAuthors%23your-submissions)). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`arxiv`](https://arxiv.org/abs/2201.11147) | [`Code`](https://github.com/zjunlp/OntoProtein) | [`Model`](https://www.huggingface.co/zjunlp/OntoProtein)
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
@@ -223,7 +235,7 @@
 [🔝](#)
 
 
-#### AI for Single Cell
+#### AI for Cell
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. [Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk](https://www.nature.com/articles/s41467-022-32111-8). **Nature Communications**. 2022. <br>
 [`Code`](https://github.com/ZJUFanLab/SpaTalk) | [`Model`](http)
 * Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. [De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution](https://www.nature.com/articles/s41467-022-34271-z). **Nature Communications**. 2022. <br>
@@ -232,7 +244,11 @@
 
 [🔝](#)
 
-#### Business Knowledge Graphs
+#### AI for Materials
+
+[🔝](#)
+
+### Other Application Papers
 * Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022. <br>
@@ -245,9 +261,5 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Chi-Man Wong,Fan Feng, Wen Zhang, Chi-Man Vong, Hui Chen, Yichi Zhang, Peng He, Huan Chen, Kun Zhao, Huajun Chen*. Improving Conversational Recommender System by Pretraining Billion-scale Knowledge Graph. ICDE2021.<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-
-[🔝](#)
-
-#### Others
 * Zhuo Chen, Wen Zhang, Yufeng Huang, Mingyang Chen, Yuxia Geng, Hongtao Yu, Zhen Bi, Yichi Zhang, Zhen Yao, Wenting Song, Xinliang Wu, Yi Yang, Song Jiang, Zhaoyang Lian, Yingying Li, Huajun Chen. Tele-Knowledge Pre-training for Fault Analysis. 39th International Conference on Data Engineering. ICDE2023.  <br>
 [`arxiv`](https://arxiv.org/abs/2210.11298) | [`Code`](https://github.com/hackerchenzhuo/KTeleBERT) | [`Model`](https://github.com/hackerchenzhuo/KTeleBERT)
