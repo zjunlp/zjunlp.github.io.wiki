@@ -216,54 +216,54 @@
 
 ### AI for Sciences
 #### AI for Molecules
-* Yin Fang, Xiaozhuan Liang, Ningyu Zhang, Kangwei Liu, Rui Huang, Zhuo Chen, Xiaohui Fan, Huajun Chen. [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/abs/2306.08018) **ICLR**. 2024.
+* Yin Fang, Xiaozhuan Liang, Ningyu Zhang, Kangwei Liu, Rui Huang, Zhuo Chen, Xiaohui Fan, Huajun Chen. [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/abs/2306.08018). **ICLR**. 2024.
 [`arxiv`](https://arxiv.org/abs/2306.08018) | [`Code`](https://github.com/zjunlp/Mol-Instructions) | [`Model`](https://github.com/zjunlp/Mol-Instructions)
-* Yin Fang, Ningyu Zhang, Zhuo Chen, Lingbing Guo, Xiaohui Fan, Huajun Chen. [Domain-Agnostic Molecular Generation with Self-feedback](https://arxiv.org/abs/2301.11259) **ICLR**. 2024.
+* Yin Fang, Ningyu Zhang, Zhuo Chen, Lingbing Guo, Xiaohui Fan, Huajun Chen. [Domain-Agnostic Molecular Generation with Self-feedback](https://arxiv.org/abs/2301.11259). **ICLR**. 2024.
 [`arxiv`](https://arxiv.org/abs/2301.11259) | [`Code`](https://github.com/zjunlp/MolGen) | [`Model`](https://github.com/zjunlp/MolGen)
-* Jiang Yinuo, Xiang Zhuang, Keyan Ding, Qiang Zhang, Huajun Chen. [Enhancing Cross Text-Molecule Learning by Self-Augmentation]() **ACL Findings**. 2024.
+* Jiang Yinuo, Xiang Zhuang, Keyan Ding, Qiang Zhang, Huajun Chen. [Enhancing Cross Text-Molecule Learning by Self-Augmentation](). **ACL Findings**. 2024.
 [`arxiv`]() | [`Code`]() | [`Model`]()
-* Jinlu Zhang, Yin Fang, Xin Shao, Huajun Chen, Ningyu Zhang, Xiaohui Fan. [The Future of Molecular Studies through the Lens of Large Language Models](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.3c01977) **Journal of Chemical Information and Modeling**. 2024.
+* Jinlu Zhang, Yin Fang, Xin Shao, Huajun Chen, Ningyu Zhang, Xiaohui Fan. [The Future of Molecular Studies through the Lens of Large Language Models](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.3c01977). **Journal of Chemical Information and Modeling**. 2024.
 [`arxiv`](https://pubs.acs.org/doi/abs/10.1021/acs.jcim.3c01977) | [`Code`]()
-* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan*, Huajun Chen*. [Knowledge Graph-enhanced Molecular Contrastive learning with Functional Prompt](https://www.nature.com/articles/s42256-023-00654-0) **Nature Machine Intelligence**. 2023.
+* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan*, Huajun Chen*. [Knowledge Graph-enhanced Molecular Contrastive learning with Functional Prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.
 [`arxiv`](https://www.nature.com/articles/s42256-023-00654-0) | [`Code`](https://github.com/HICAI-ZJU/KANO) | [`Model`](https://github.com/HICAI-ZJU/KANO)
-* Xiang Zhuang, Qiang Zhang, Keyan Ding, Yatao Bian, Xiao Wang, Jingsong Lv, Hongyang Chen, Huajun Chen. [Learning Invariant Molecular Representation in Latent Discrete Space](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f780a86b7145988ac219d49d8e37a58f-Abstract-Conference.html) **NeurIPS**. 2023.
+* Xiang Zhuang, Qiang Zhang, Keyan Ding, Yatao Bian, Xiao Wang, Jingsong Lv, Hongyang Chen, Huajun Chen. [Learning Invariant Molecular Representation in Latent Discrete Space](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f780a86b7145988ac219d49d8e37a58f-Abstract-Conference.html). **NeurIPS**. 2023.
 [`arxiv`](https://arxiv.org/abs/2310.14170) | [`Code`](https://github.com/HICAI-ZJU/iMoLD) | [`Model`](https://github.com/HICAI-ZJU/iMoLD)
-* Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton–Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://proceedings.neurips.cc/paper_files/paper/2023/file/43e8fd8b9581faa71a6a61602bc28435-Paper-Conference.pdf) **NeurIPS**. 2023.
+* Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton–Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://proceedings.neurips.cc/paper_files/paper/2023/file/43e8fd8b9581faa71a6a61602bc28435-Paper-Conference.pdf). **NeurIPS**. 2023.
 [`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`](https://github.com/zjukg/NCGNN) | [`Model`](https://github.com/zjukg/NCGNN)
-* Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen. [Graph Sampling-based Meta-Learning for Molecular Property Prediction](https://www.ijcai.org/proceedings/2023/0526.pdf) **IJCAI**. 2023.
+* Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen. [Graph Sampling-based Meta-Learning for Molecular Property Prediction](https://www.ijcai.org/proceedings/2023/0526.pdf). **IJCAI**. 2023.
 [`arxiv`](https://arxiv.org/abs/2306.16780) | [`Code`](https://github.com/HICAI-ZJU/GS-Meta) | [`Model`](https://github.com/HICAI-ZJU/GS-Meta)
-* Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan, Huajun ChenCode. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://github.com/ZJU-Fangyin/KCL) **AAAI**. 2022.
+* Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan, Huajun ChenCode. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://github.com/ZJU-Fangyin/KCL). **AAAI**. 2022.
 [`arxiv`](https://arxiv.org/abs/2112.00544) | [`Code`](https://github.com/ZJU-Fangyin/KCL) | [`Model`](https://github.com/ZJU-Fangyin/KCL)
 
 [🔝](#)
 
 #### AI for Proteins
-* Yuhao Wang, Qiang Zhang, Ming Qin, Xiang Zhuang, Xiaotong Li, Zhichen Gong, Zeyuan Wang, Yu Zhao, Jianhua Yao, Keyan Ding, Huajun Chen. [Knowledge-aware Reinforced Language Models for Protein Directed Evolution]() **ICML**. 2024.
+* Yuhao Wang, Qiang Zhang, Ming Qin, Xiang Zhuang, Xiaotong Li, Zhichen Gong, Zeyuan Wang, Yu Zhao, Jianhua Yao, Keyan Ding, Huajun Chen. [Knowledge-aware Reinforced Language Models for Protein Directed Evolution](). **ICML**. 2024.
 [`arxiv`]() | [`Code`]() | [`Model`]()
-* Zeyuan Wang, Qiang Zhang, Keyan Ding, Ming Qin, Xiang Zhuang, Xiaotong Li, Huajun Chen. [InstructProtein: Aligning Human and Protein Language via Knowledge Instruction](https://arxiv.org/abs/2310.03269) **ACL**. 2024.
+* Zeyuan Wang, Qiang Zhang, Keyan Ding, Ming Qin, Xiang Zhuang, Xiaotong Li, Huajun Chen. [InstructProtein: Aligning Human and Protein Language via Knowledge Instruction](https://arxiv.org/abs/2310.03269). **ACL**. 2024.
 [`arxiv`](https://arxiv.org/abs/2310.03269) | [`Code`](https://github.com/HICAI-ZJU/InstructProtein) | [`Model`](https://github.com/HICAI-ZJU/InstructProtein)
-* Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/pdf?id=XGagtiJ8XC) **ICLR**. 2023.
+* Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/pdf?id=XGagtiJ8XC). **ICLR**. 2023.
 [`arxiv`](https://openreview.net/forum?id=XGagtiJ8XC) | [`Code`](https://github.com/HICAI-ZJU/PromptProtein) | [`Model`](https://github.com/HICAI-ZJU/PromptProtein)
-* Ming Qin, Keyan Ding, Bin Wu, Zhenping Li, Haihong Yang, Zeyuan Wang, Hongbin Ye, Haoran Yu, Huajun Chen, Qiang Zhang. [Active Finetuning Protein Language Model: A Budget-Friendly Method for Directed Evolution](https://ebooks.iospress.nl/doi/10.3233/FAIA230481) **ECAI**. 2023.
+* Ming Qin, Keyan Ding, Bin Wu, Zhenping Li, Haihong Yang, Zeyuan Wang, Hongbin Ye, Haoran Yu, Huajun Chen, Qiang Zhang. [Active Finetuning Protein Language Model: A Budget-Friendly Method for Directed Evolution](https://ebooks.iospress.nl/doi/10.3233/FAIA230481). **ECAI**. 2023.
 [`arxiv`](https://ebooks.iospress.nl/doi/10.3233/FAIA230481) | [`Code`]() | [`Model`]()
-* Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen. [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147) **ICLR**. 2022.
+* Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen. [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **ICLR**. 2022.
 [`arxiv`](https://arxiv.org/abs/2201.11147) | [`Code`](https://github.com/zjunlp/OntoProtein) | [`Model`](https://github.com/zjunlp/OntoProtein)
 
 [🔝](#)
 
 
 #### AI for Cells
-* Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , HuajunChen*, Xiaohui Fan*. [De Novo Analysis of Bulk RNA-seq Data at Spatially Resolved Single-cell Resolution](https://www.nature.com/articles/s41467-022-34271-z) **Nature Communications**. 2022.
+* Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , HuajunChen*, Xiaohui Fan*. [De Novo Analysis of Bulk RNA-seq Data at Spatially Resolved Single-cell Resolution](https://www.nature.com/articles/s41467-022-34271-z). **Nature Communications**. 2022.
 [`arxiv`](https://www.biorxiv.org/content/10.1101/2022.01.15.476472v2) | [`Code`](https://github.com/ZJUFanLab/bulk2space) | [`Model`](https://github.com/ZJUFanLab/bulk2space)
-* Xin Shao, Chengyu Li, Haihong Yang, Xiaoyan Lu, Jie Liao, Jingyang Qian, Kai Wang, Junyun Cheng, Penghui Yang, Huajun Chen*, Xiao Xu*, Xiaohui Fan*. [Knowledge-graph-based Cell-cell Communication Inference for Spatially Resolved Transcriptomic Data with SpaTalk](https://www.nature.com/articles/s41467-022-32111-8) **Nature Communications**. 2022.
+* Xin Shao, Chengyu Li, Haihong Yang, Xiaoyan Lu, Jie Liao, Jingyang Qian, Kai Wang, Junyun Cheng, Penghui Yang, Huajun Chen*, Xiao Xu*, Xiaohui Fan*. [Knowledge-graph-based Cell-cell Communication Inference for Spatially Resolved Transcriptomic Data with SpaTalk](https://www.nature.com/articles/s41467-022-32111-8). **Nature Communications**. 2022.
 [`arxiv`](https://www.nature.com/articles/s41467-022-32111-8) | [`Code`](https://github.com/ZJUFanLab/SpaTalk) | [`Model`](https://github.com/ZJUFanLab/SpaTalk)
-* Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*. [scDeepSort: A Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052) **Nucleic Acids Research**. 2021.
+* Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*. [scDeepSort: A Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052). **Nucleic Acids Research**. 2021.
 [`arxiv`](https://academic.oup.com/nar/article/49/21/e122/6368052) | [`Code`](https://github.com/ZJUFanLab/scDeepSort) | [`Model`](https://github.com/ZJUFanLab/scDeepSort)
 
 [🔝](#)
 
 #### AI for Materials
-* Jiyu Cui, Fang Wu, Wen Zhang, Lifeng Yang, Jianbo Hu, Yin Fang, Peng Ye, Qiang Zhang, Xian Suo, Yiming Mo, Xili Cui, Huajun Chen*, Huabin Xing*. [Direct Prediction of Gas Adsorption via Spatial Atom Interaction Learning](https://www.nature.com/articles/s41467-023-42863-6) **Nature Communications**. 2023.
+* Jiyu Cui, Fang Wu, Wen Zhang, Lifeng Yang, Jianbo Hu, Yin Fang, Peng Ye, Qiang Zhang, Xian Suo, Yiming Mo, Xili Cui, Huajun Chen*, Huabin Xing*. [Direct Prediction of Gas Adsorption via Spatial Atom Interaction Learning](https://www.nature.com/articles/s41467-023-42863-6). **Nature Communications**. 2023.
 [`arxiv`](https://www.nature.com/articles/s41467-023-42863-6) | [`Code`](https://github.com/DeepSorption/DeepSorption1.0) | [`Model`](https://github.com/DeepSorption/DeepSorption1.0)
 
 [🔝](#)
