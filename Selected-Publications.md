@@ -51,6 +51,8 @@
 ## Research Papers
 ### Knowledge Graphs
 #### Extraction & KG Construction
+* Honghao Gui, Lin Yuan, Hongbin Ye, Ningyu Zhang, Mengshu Sun, Lei Liang, Huajun Chen. ACL 2024. IEPile: Unearthing Large-Scale Schema-Based Information Extraction Corpus.  <br>
+[`arxiv`](https://arxiv.org/abs/2402.14710) | [`Code`](https://github.com/zjunlp/IEPile) | [`Model`](https://github.com/zjunlp/IEPile)
 * Ningyu Zhang, Bozhong Tian, Siyuan Cheng, Xiaozhuan Liang, Yi Hu, Kouying Xue, Yanjie Gou, Xi Chen, Huajun Chen. IJCAI 2024. InstructEdit: Instruction-based Knowledge Editing for Large Language Models.  <br>
 [`arxiv`](https://arxiv.org/abs/2402.16123) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](https://zjunlp.github.io/project/InstructEdit)
 * Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen. IJCAI 2024. Continual multimodal knowledge graph construction.  <br>
@@ -179,6 +181,8 @@
 [🔝](#)
 
 #### Model/Knowledge Editing with LLM
+* Mengru Wang, Ningyu Zhang, Ziwen Xu, Zekun Xi, Shumin Deng, Yunzhi Yao, Qishen Zhang, Linyi Yang, Jindong Wang, Huajun Chen. Detoxifying Large Language Models via Knowledge Editing. ACL 2024.  <br>
+[`arxiv`](https://arxiv.org/abs/2403.14472) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](https://www.zjukg.org/project/SafeEdit/)
 * Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang*. Can We Edit Multimodal Large Language Models? EMNLP2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang*. [Editing Large Language Models: Problems, Methods, and Opportunities](https://arxiv.org/abs/2305.13172). EMNLP2023. <br>
@@ -189,6 +193,9 @@
 #### Hallucination Detection and Mitigation
 * Xiang Chen, Duanzheng Song, Honghao Gui, Chenxi Wang, Ningyu Zhang, Jiang Yong, Fei Huang, Chengfei Lv, Dan Zhang, Huajun Chen. IJCAI 2024. FactCHD: Benchmarking Fact-Conflicting Hallucination Detection.  <br>
 [`arxiv`](hhttps://arxiv.org/abs/2310.12086) | [`Code`](https://github.com/zjunlp/FactCHD) | [`Model`](zjunlp.github.io/project/FactCHD)
+
+* Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen. ACL2024. Unified Hallucination Detection for Multimodal Large Language Models.  <br>
+[`arxiv`](https://arxiv.org/abs/2402.03190) | [`Code`](https://github.com/OpenKG-ORG/EasyDetect) | [`Model`](https://openkg-org.github.io/EasyDetect)
 
 [🔝](#)
 
@@ -217,6 +224,10 @@
 [🔝](#)
 
 #### Tools and AI Agents
+* Jintian Zhang, Xin Xu, Ningyu Zhang, Ruibo Liu, Bryan Hooi, Shumin Deng. ACL 2024. Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View.  <br>
+[`arxiv`](https://arxiv.org/abs/2310.02124) | [`Code`](https://github.com/zjunlp/MachineSoM) | [`Model`](https://zjunlp.github.io/project/MachineSoM)
+* Shuofei Qiao, Ningyu Zhang, Runnan Fang, Yujie Luo, Wangchunshu Zhou, Yuchen Eleanor Jiang, Chengfei Lv, Huajun Chen. ACL 2024. AutoAct: Automatic agent learning from scratch via self-planning.  <br>
+[`arxiv`](https://arxiv.org/abs/2401.05268) | [`Code`](https://github.com/zjunlp/AutoAct) | [`Model`](zjunlp.github.io/project/AutoAct)
 
 [🔝](#)
 
@@ -275,6 +286,9 @@
 [🔝](#)
 
 ### Other Application Papers
+* Zhen Bi, Ningyu Zhang, Yida Xue, Yixin Ou, Daxiong Ji, Guozhou Zheng, Huajun Chen. OceanGPT: A Large Language Model for Ocean Science Tasks
+. 39th International Conference on Data Engineering. ACL 024.  <br>
+[`arxiv`](https://arxiv.org/abs/2310.02031) | [`Code`](https://github.com/zjunlp/KnowLM) | [`Model`](https://huggingface.co/zjunlp/OceanGPT-7B-v0.1)
 * Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022. <br>
