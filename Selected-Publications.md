@@ -51,6 +51,10 @@
 ## Research Papers
 ### Knowledge Graphs
 #### Extraction & KG Construction
+* Ningyu Zhang, Bozhong Tian, Siyuan Cheng, Xiaozhuan Liang, Yi Hu, Kouying Xue, Yanjie Gou, Xi Chen, Huajun Chen. IJCAI 2024. InstructEdit: Instruction-based Knowledge Editing for Large Language Models.  <br>
+[`arxiv`](https://arxiv.org/abs/2402.16123) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](https://zjunlp.github.io/project/InstructEdit)
+* Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen. IJCAI 2024. Continual multimodal knowledge graph construction.  <br>
+[`arxiv`](https://arxiv.org/abs/2305.08698) | [`Code`]() | [`Model`]()
 * Hongbin Ye, Honghao Gui, Xin Xu, Huajun Chen, Ningyu Zhang*. [Schema-adaptable Knowledge Graph Construction](https://arxiv.org/abs/2305.08703). EMNLP 2023 Finding. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **Special Interest Group on Information Retrieval (SIGIR)**. 2023. <br> 
