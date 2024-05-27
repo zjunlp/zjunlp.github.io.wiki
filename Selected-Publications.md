@@ -53,11 +53,11 @@
 ## Research Papers
 ### Knowledge Graphs
 #### Extraction & KG Construction
-* Honghao Gui, Lin Yuan, Hongbin Ye, Ningyu Zhang, Mengshu Sun, Lei Liang, Huajun Chen. ACL 2024. IEPile: Unearthing Large-Scale Schema-Based Information Extraction Corpus.  <br>
+* Honghao Gui, Lin Yuan, Hongbin Ye, Ningyu Zhang, Mengshu Sun, Lei Liang, Huajun Chen. IEPile: Unearthing Large-Scale Schema-Based Information Extraction Corpus.  ACL 2024.  <br>
 [`arxiv`](https://arxiv.org/abs/2402.14710) | [`Code`](https://github.com/zjunlp/IEPile) | [`Model`](https://github.com/zjunlp/IEPile)
-* Ningyu Zhang, Bozhong Tian, Siyuan Cheng, Xiaozhuan Liang, Yi Hu, Kouying Xue, Yanjie Gou, Xi Chen, Huajun Chen. IJCAI 2024. InstructEdit: Instruction-based Knowledge Editing for Large Language Models.  <br>
+* Ningyu Zhang, Bozhong Tian, Siyuan Cheng, Xiaozhuan Liang, Yi Hu, Kouying Xue, Yanjie Gou, Xi Chen, Huajun Chen.  InstructEdit: Instruction-based Knowledge Editing for Large Language Models.  IJCAI 2024. <br>
 [`arxiv`](https://arxiv.org/abs/2402.16123) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](https://zjunlp.github.io/project/InstructEdit)
-* Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen. IJCAI 2024. Continual multimodal knowledge graph construction.  <br>
+* Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen. Continual multimodal knowledge graph construction.IJCAI 2024.   <br>
 [`arxiv`](https://arxiv.org/abs/2305.08698) | [`Code`]() | [`Model`]()
 * Hongbin Ye, Honghao Gui, Xin Xu, Huajun Chen, Ningyu Zhang*. [Schema-adaptable Knowledge Graph Construction](https://arxiv.org/abs/2305.08703). EMNLP 2023 Finding. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
