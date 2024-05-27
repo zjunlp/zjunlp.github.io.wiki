@@ -183,6 +183,8 @@
 [🔝](#)
 
 #### Hallucination Detection and Mitigation
+* Xiang Chen, Duanzheng Song, Honghao Gui, Chenxi Wang, Ningyu Zhang, Jiang Yong, Fei Huang, Chengfei Lv, Dan Zhang, Huajun Chen. IJCAI 2024. FactCHD: Benchmarking Fact-Conflicting Hallucination Detection.  <br>
+[`arxiv`](hhttps://arxiv.org/abs/2310.12086) | [`Code`](https://github.com/zjunlp/FactCHD) | [`Model`](zjunlp.github.io/project/FactCHD)
 
 [🔝](#)
 
