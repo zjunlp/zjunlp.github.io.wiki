@@ -289,7 +289,7 @@
 
 ### Other Application Papers
 * Zhen Bi, Ningyu Zhang, Yida Xue, Yixin Ou, Daxiong Ji, Guozhou Zheng, Huajun Chen. OceanGPT: A Large Language Model for Ocean Science Tasks
-. 39th International Conference on Data Engineering. ACL 024.  <br>
+. 39th International Conference on Data Engineering. ACL2024.  <br>
 [`arxiv`](https://arxiv.org/abs/2310.02031) | [`Code`](https://github.com/zjunlp/KnowLM) | [`Model`](https://huggingface.co/zjunlp/OceanGPT-7B-v0.1)
 * Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
