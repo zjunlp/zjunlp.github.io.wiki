@@ -106,6 +106,10 @@
 
 [🔝](#)
 #### Representation & KG Embedding
+* Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yin Fang, Wen Zhang, Huajun Chen. Revisit and Outstrip Entity Alignment: A Perspective of Generative Models. ICLR 2024. <br>
+[`arxiv`](https://arxiv.org/abs/2305.14651) | [`Code`]() | [`Model`]()
+* Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yichi Zhang, Zequn Sun, Zhongpu Bo, Yin Fang, Xiaoze Liu, Huajun Chen, Wen Zhang. Distributed Representations of Entities in Open-World Knowledge Graphs. Knowledge-Based Systems. <br>
+[`arxiv`](https://arxiv.org/abs/2010.08114) | [`Code`]() | [`Model`]()
 * Yufeng Huang, Jiji Tang, Zhuo Chen, Rongsheng Zhang, Xinfeng Zhang, Weijie Chen, Zeng Zhao, Tangjie Lv, Zhipeng Hu, Wen Zhang. Structure-CLIP: Enhance Multi-modal Language Representations with Structure Knowledge. AAAI 2024. <br>
 [`arxiv`](https://arxiv.org/pdf/2305.06152.pdf) | [`Code`]() | [`Model`]()
 * Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
@@ -133,6 +137,8 @@
 
 [🔝](#)
 #### Reasoning & KG Pretrainig
+* Zezhong Xu, Wen Zhang, Peng Ye, Lei Liang and Huajun Chen. Prompt-fused framework for Inductive Logical Query Answering. COLING 2024. <br>
+[`arxiv`](https://arxiv.org/pdf/2403.12646.pdf) | [`Code`](#) | [`Model`](#)
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2209.08779) | [`Code`](https://github.com/zjukg/ENeSy) | [`Model`](#)
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
@@ -167,7 +173,8 @@
 [🔝](#)
 
 #### Multi-Modal Knowledge Graphs
-
+* Yichi Zhang, Zhuo Chen, Lei Liang, Huajun Chen and Wen Zhang. Unleashing the Power of Imbalanced Modality Information for Multi-modal Knowledge Graph Completion. COLING 2024. <br>
+[`arxiv`](https://arxiv.org/pdf/2402.15444v1.pdf) | [`Code`](#) | [`Model`](#) 
 [🔝](#)
 
 ### Large Language Models
