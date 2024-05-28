@@ -107,11 +107,11 @@
 [🔝](#)
 #### Representation & KG Embedding
 * Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yin Fang, Wen Zhang, Huajun Chen. Revisit and Outstrip Entity Alignment: A Perspective of Generative Models. ICLR 2024. <br>
-[`arxiv`](https://arxiv.org/abs/2305.14651) | [`Code`]() | [`Model`]()
+[`arxiv`](https://arxiv.org/abs/2305.14651) | [`Code`](https://github.com/zjukg/GEEA) | [`Model`]()
 * Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yichi Zhang, Zequn Sun, Zhongpu Bo, Yin Fang, Xiaoze Liu, Huajun Chen, Wen Zhang. Distributed Representations of Entities in Open-World Knowledge Graphs. Knowledge-Based Systems. <br>
-[`arxiv`](https://arxiv.org/abs/2010.08114) | [`Code`]() | [`Model`]()
+[`arxiv`](https://arxiv.org/abs/2010.08114) | [`Code`](https://github.com/guolingbing/Decentralized-Attention-Network) | [`Model`]()
 * Yufeng Huang, Jiji Tang, Zhuo Chen, Rongsheng Zhang, Xinfeng Zhang, Weijie Chen, Zeng Zhao, Tangjie Lv, Zhipeng Hu, Wen Zhang. Structure-CLIP: Enhance Multi-modal Language Representations with Structure Knowledge. AAAI 2024. <br>
-[`arxiv`](https://arxiv.org/pdf/2305.06152.pdf) | [`Code`]() | [`Model`]()
+[`arxiv`](https://arxiv.org/pdf/2305.06152.pdf) | [`Code`](https://github.com/zjukg/Structure-CLIP) | [`Model`]()
 * Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`]() | [`Model`]()
 * Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song and Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
@@ -137,8 +137,12 @@
 
 [🔝](#)
 #### Reasoning & KG Pretrainig
+* Wen Zhang, Yajing Xu, Peng Ye, Zhiwei Huang, Zezhong Xu, Jiaoyan Chen, Jeff Z. Pan, Huajun Chen. Start from Zero: Triple Set Prediction for Automatic Knowledge Graph Completion. TKDE 2024. <br>
+[`paper`](https://www.computer.org/csdl/journal/tk/5555/01/10529617/1WUyYatsBIk) | [`Code`](#) | [`Model`](#)
+* 朱渝珊, 张文, 王晓珂, 李志宇, 陈名杨, 姚祯, 陈辉, 陈华钧. 基于双向模仿蒸馏的电子商务知识图谱预训练模型高效增量学习方法. 软件学报 2024. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zezhong Xu, Wen Zhang, Peng Ye, Lei Liang and Huajun Chen. Prompt-fused framework for Inductive Logical Query Answering. COLING 2024. <br>
-[`arxiv`](https://arxiv.org/pdf/2403.12646.pdf) | [`Code`](#) | [`Model`](#)
+[`arxiv`](https://arxiv.org/abs/2403.12646) | [`Code`](https://github.com/yep96/Pro_QE) | [`Model`](#)
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2209.08779) | [`Code`](https://github.com/zjukg/ENeSy) | [`Model`](#)
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
@@ -157,6 +161,7 @@
 [`arxiv`]() | [`Code`](https://github.com/yep96/Educe) | [`Model`](#)
 
 [🔝](#)
+
 #### KG-augmented Deep Models
 * Zhuo Chen, Yufeng Huang, Jiaoyan Chen, Yuxia Geng, Wen Zhang, Yin Fang, Jeff Z. Pan, Huajun Chen*. DUET: Cross-modal Semantic Grounding for Contrastive Zero-shot Learning. Thirty-Seventh AAAI Conference on Artificial Intelligence.  AAAI2023 <br>
 [`arxiv`](https://arxiv.org/abs/2207.01328) | [`Code`](https://github.com/zjukg/DUET) | [`Model`](https://github.com/zjukg/DUET)
@@ -170,11 +175,14 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhuo Chen, Jiaoyan Chen, Yuxia Geng, Jeff Z. Pan, Zonggang Yuan and Huajun Chen*. Zero-shot Visual Question Answering using Knowledge Graph. 20th International Semantic Web Conference. ISWC2021. <br>
 [`arxiv`](https://arxiv.org/abs/2107.05348) | [`Code`](https://github.com/China-UK-ZSL/ZS-F-VQA) | [`Model`](https://github.com/China-UK-ZSL/ZS-F-VQA)
+
 [🔝](#)
 
 #### Multi-Modal Knowledge Graphs
 * Yichi Zhang, Zhuo Chen, Lei Liang, Huajun Chen and Wen Zhang. Unleashing the Power of Imbalanced Modality Information for Multi-modal Knowledge Graph Completion. COLING 2024. <br>
-[`arxiv`](https://arxiv.org/pdf/2402.15444v1.pdf) | [`Code`](#) | [`Model`](#) 
+[`arxiv`](https://arxiv.org/pdf/2402.15444v1.pdf) | [`Code`](https://github.com/zjukg/AdaMF-MAT) | [`Model`](#) 
+* Yichi Zhang, Zhuo Chen, Lingbing Guo, Yajing Xu, Binbin Hu, Ziqi Liu, Wen Zhang, Huajun Chen. NativE: Multi-modal Knowledge Graph Completion in the Wild. SIGIR 2024 <br>
+[`paper`](https://www.researchgate.net/publication/379508830_NativE_Multi-modal_Knowledge_Graph_Completion_in_the_Wild) | [`Code`](https://github.com/zjukg/NATIVE) | [`Model`](#) 
 [🔝](#)
 
 ### Large Language Models
@@ -211,6 +219,10 @@
 [🔝](#)
 
 #### Knowledge Augmentation in LLM
+* Junjie Wang, Dan Yang, Binbin Hu, Yue Shen, Ziqi Liu, Wen Zhang, Jinjie Gu, Zhiqiang Zhang. Know Your Needs Better: Towards Structured Understanding of Marketer Demands with Analogical Reasoning Augmented LLMs. KDD 2024 <br>
+[`arxiv`](https://arxiv.org/pdf/2401.04319) | [`Code`](https://github.com/wjj0122/ARALLM) | [`Model`](#)
+* Yichi Zhang, Zhuo Chen, Yin Fang, Yanxi Lu, Fangming Li, Wen Zhang, Huajun Chen. Knowledgeable preference alignment for llms in domain-specific question answering. ACL 2024 Findings. <br>
+[`arxiv`](https://arxiv.org/pdf/2311.06503) | [`Code`](https://github.com/zjukg/KnowPAT) | [`Model`](#)
 * Yunzhi Yao, Peng Wang, Shengyu Mao, Chuanqi Tan, Fei Huang, Huajun Chen, Ningyu Zhang*. [Knowledge Rumination for Pre-trained Language Models](https://arxiv.org/abs/2305.08732). EMNLP 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
