@@ -106,6 +106,8 @@
 
 [🔝](#)
 #### Representation & KG Embedding
+* Yufeng Huang, Jiji Tang, Zhuo Chen, Rongsheng Zhang, Xinfeng Zhang, Weijie Chen, Zeng Zhao, Tangjie Lv, Zhipeng Hu, Wen Zhang. Structure-CLIP: Enhance Multi-modal Language Representations with Structure Knowledge. AAAI 2024. <br>
+[`arxiv`](https://arxiv.org/pdf/2305.06152.pdf) | [`Code`]() | [`Model`]()
 * Lingbing Guo, Weiqing Wang, Zhuo Chen, Ningyu Zhang, Zequn Sun, Yixuan Lai, Qiang Zhang, Huajun Chen. [Newton-Cotes Graph Neural Networks: On the Time Evolution of Dynamic Systems](https://arxiv.org/abs/2305.14642). 37th Conference on Neural Information Processing Systems. NeurIPS2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2305.14642) | [`Code`]() | [`Model`]()
 * Zhuo Chen, Jiaoyan Chen, Wen Zhang*, Lingbing Guo, Yin Fang, Yufeng Huang, Yichi Zhang, Yuxia Geng, Jeff Z. Pan, Wenting Song and Huajun Chen. MEAformer: Multi-modal Entity Alignment Transformer for Meta Modality Hybrid. 31th ACM International Conference on Multimedia. ACMMM2023. <br> 
