@@ -108,7 +108,7 @@
 #### Representation & KG Embedding
 * Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yin Fang, Wen Zhang, Huajun Chen. Revisit and Outstrip Entity Alignment: A Perspective of Generative Models. ICLR 2024. <br>
 [`arxiv`](https://arxiv.org/abs/2305.14651) | [`Code`](https://github.com/zjukg/GEEA) | [`Model`]()
-* Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yichi Zhang, Zequn Sun, Zhongpu Bo, Yin Fang, Xiaoze Liu, Huajun Chen, Wen Zhang. Distributed Representations of Entities in Open-World Knowledge Graphs. Knowledge-Based Systems. <br>
+* Lingbing Guo, Zhuo Chen, Jiaoyan Chen, Yichi Zhang, Zequn Sun, Zhongpu Bo, Yin Fang, Xiaoze Liu, Huajun Chen, Wen Zhang. Distributed Representations of Entities in Open-World Knowledge Graphs. Knowledge-Based Systems. 2024<br>
 [`arxiv`](https://arxiv.org/abs/2010.08114) | [`Code`](https://github.com/guolingbing/Decentralized-Attention-Network) | [`Model`]()
 * Yufeng Huang, Jiji Tang, Zhuo Chen, Rongsheng Zhang, Xinfeng Zhang, Weijie Chen, Zeng Zhao, Tangjie Lv, Zhipeng Hu, Wen Zhang. Structure-CLIP: Enhance Multi-modal Language Representations with Structure Knowledge. AAAI 2024. <br>
 [`arxiv`](https://arxiv.org/pdf/2305.06152.pdf) | [`Code`](https://github.com/zjukg/Structure-CLIP) | [`Model`]()
@@ -124,7 +124,7 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, Huajun Chen*. Federated Knowledge Graph Completion via Embedding-Contrastive Learning. Knowledge-Based Systems. <br>
+* Mingyang Chen, Wen Zhang, Zonggang Yuan, Yantao Jia, Huajun Chen*. Federated Knowledge Graph Completion via Embedding-Contrastive Learning. Knowledge-Based Systems. 2023<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Lingbing Guo，Zequn Sun，Mingyang Chen，Wei Hu，Qiang Zhang，Huajun Chen*. Understanding and Improving Knowledge Graph Embedding for Entity Alignment. International Conference on Machine Learning (ICML2022) <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -145,6 +145,8 @@
 [`arxiv`](https://arxiv.org/abs/2403.12646) | [`Code`](https://github.com/yep96/Pro_QE) | [`Model`](#)
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
 [`arxiv`](https://arxiv.org/abs/2209.08779) | [`Code`](https://github.com/zjukg/ENeSy) | [`Model`](#)
+* Zezhong Xu, Peng Ye, Juan Li, Huajun Chen, Wen Zhang*. [Differentiable learning of rules with constants in knowledge graph](https://www.sciencedirect.com/science/article/pii/S0950705123004367?dgcid=author). **Knowledge-based Systems**. 2023. <br> 
+[`arxiv`]() | [`Code`](https://github.com/yep96/Educe) | [`Model`](#)
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
@@ -157,8 +159,7 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022)  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Zezhong Xu, Peng Ye, Juan Li, Huajun Chen, Wen Zhang*. [Differentiable learning of rules with constants in knowledge graph](https://www.sciencedirect.com/science/article/pii/S0950705123004367?dgcid=author). **Knowledge-based Systems**. 2023. <br> 
-[`arxiv`]() | [`Code`](https://github.com/yep96/Educe) | [`Model`](#)
+
 
 [🔝](#)
 
