@@ -41,12 +41,13 @@
 ## Tools & Data Resource Papers
 * Yin Fang, Xiaozhuan Liang, Ningyu Zhang, Kangwei Liu, Rui Huang, Zhuo Chen, Xiaohui Fan, Huajun Chen. [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/abs/2306.08018). **ICLR**. 2024. <br>
 [`arxiv`](https://arxiv.org/abs/2306.08018) | [`Code`](https://github.com/zjunlp/Mol-Instructions) | [`Model`](https://github.com/zjunlp/Mol-Instructions)
+* Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhang, Ningyu, Xin Xu, Li Tao, Haiyang Yu, Hongbin Ye, Xin Xie, Xiang Chen, Zhoubo Li, Lei Li, Xiaozhuan Liang, Yunzhi Yao, Shumin Deng, Zhenru Zhang, Chuanqi Tan, Fei Huang, Guozhou Zheng and Huajun Chen. “DeepKE: A Deep Learning Based Knowledge Extraction Toolkit for Knowledge Base Population.” Conference on Empirical Methods in Natural Language Processing (2022). <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Xiangnan Chen, Zhen Yao, Mingyang Chen,  Zonggang Yuan, Feiyu Xiong and   Huajun Chen*. NeuralKG: An Open Source Library for Diverse Representation Learning of Knowledge Graphs. SIGIR2022 <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
-* Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
-[`arxiv`](#) | [`Code`](#) | [`Model`](#)
+
 
 [🔝](#)
 
@@ -211,10 +212,10 @@
 [🔝](#)
 
 #### Hallucination Detection and Mitigation
-* Xiang Chen, Duanzheng Song, Honghao Gui, Chenxi Wang, Ningyu Zhang, Jiang Yong, Fei Huang, Chengfei Lv, Dan Zhang, Huajun Chen. IJCAI 2024. FactCHD: Benchmarking Fact-Conflicting Hallucination Detection.  <br>
+* Xiang Chen, Duanzheng Song, Honghao Gui, Chenxi Wang, Ningyu Zhang, Jiang Yong, Fei Huang, Chengfei Lv, Dan Zhang, Huajun Chen.  FactCHD: Benchmarking Fact-Conflicting Hallucination Detection. IJCAI 2024. <br>
 [`arxiv`](hhttps://arxiv.org/abs/2310.12086) | [`Code`](https://github.com/zjunlp/FactCHD) | [`Model`](zjunlp.github.io/project/FactCHD)
 
-* Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen. ACL2024. Unified Hallucination Detection for Multimodal Large Language Models.  <br>
+* Xiang Chen, Chenxi Wang, Yida Xue, Ningyu Zhang, Xiaoyan Yang, Qiang Li, Yue Shen, Lei Liang, Jinjie Gu, Huajun Chen.  Unified Hallucination Detection for Multimodal Large Language Models. ACL2024. <br>
 [`arxiv`](https://arxiv.org/abs/2402.03190) | [`Code`](https://github.com/OpenKG-ORG/EasyDetect) | [`Model`](https://openkg-org.github.io/EasyDetect)
 
 [🔝](#)
