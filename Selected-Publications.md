@@ -41,6 +41,8 @@
 ## Tools & Data Resource Papers
 * Yin Fang, Xiaozhuan Liang, Ningyu Zhang, Kangwei Liu, Rui Huang, Zhuo Chen, Xiaohui Fan, Huajun Chen. [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/abs/2306.08018). **ICLR**. 2024. <br>
 [`arxiv`](https://arxiv.org/abs/2306.08018) | [`Code`](https://github.com/zjunlp/Mol-Instructions) | [`Model`](https://github.com/zjunlp/Mol-Instructions)
+* Xiang Chen, Duanzheng Song, Honghao Gui, Chenxi Wang, Ningyu Zhang, Jiang Yong, Fei Huang, Chengfei Lv, Dan Zhang, Huajun Chen.  FactCHD: Benchmarking Fact-Conflicting Hallucination Detection. IJCAI 2024. <br>
+[`arxiv`](hhttps://arxiv.org/abs/2310.12086) | [`Code`](https://github.com/zjunlp/FactCHD) | [`Model`](zjunlp.github.io/project/FactCHD)
 * Wen Zhang, Zhen Yao, Mingyang Chen, Zhiwei Huang, Huajun Chen*.  NeuralKG-ind: A Python Library for Inductive Knowledge Graph Representation Learning. SIGIR2023.<br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Zhang, Ningyu, Xin Xu, Li Tao, Haiyang Yu, Hongbin Ye, Xin Xie, Xiang Chen, Zhoubo Li, Lei Li, Xiaozhuan Liang, Yunzhi Yao, Shumin Deng, Zhenru Zhang, Chuanqi Tan, Fei Huang, Guozhou Zheng and Huajun Chen. “DeepKE: A Deep Learning Based Knowledge Extraction Toolkit for Knowledge Base Population.” Conference on Empirical Methods in Natural Language Processing (2022). <br>
