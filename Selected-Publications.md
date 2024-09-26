@@ -251,6 +251,8 @@
 [🔝](#)
 
 #### Tools and AI Agents
+* Shuofei Qiao, Runnan Fang, Ningyu Zhang, Yuqi Zhu, Xiang Chen, Shumin Deng, Yong Jiang, Pengjun Xie, Fei Huang, Huajun Chen. NeurIPS 2024. Agent Planning with World Knowledge Model.  <br>
+[`arxiv`](https://arxiv.org/abs/2405.14205) | [`Code`](https://github.com/zjunlp/WKM) | [`Model`](zjunlp.github.io/project/WKM)
 * Jintian Zhang, Xin Xu, Ningyu Zhang, Ruibo Liu, Bryan Hooi, Shumin Deng. ACL 2024. Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View.  <br>
 [`arxiv`](https://arxiv.org/abs/2310.02124) | [`Code`](https://github.com/zjunlp/MachineSoM) | [`Model`](https://zjunlp.github.io/project/MachineSoM)
 * Shuofei Qiao, Ningyu Zhang, Runnan Fang, Yujie Luo, Wangchunshu Zhou, Yuchen Eleanor Jiang, Chengfei Lv, Huajun Chen. ACL 2024. AutoAct: Automatic agent learning from scratch via self-planning.  <br>
