@@ -204,6 +204,10 @@
 [🔝](#)
 
 #### Model/Knowledge Editing with LLM
+* Peng Wang, Zexi Li, Ningyu Zhang, Ziwen Xu, Yunzhi Yao, Yong Jiang, Pengjun Xie, Fei Huang, Huajun Chen. WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models. NeurIPS 2024.  <br>
+[`arxiv`](https://arxiv.org/abs/2405.14768) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](#)
+* Yunzhi Yao, Ningyu Zhang, Zekun Xi, Mengru Wang, Ziwen Xu, Shumin Deng, Huajun Chen. Knowledge Circuits in Pretrained Transformers. NeurIPS 2024.  <br>
+[`arxiv`](https://arxiv.org/abs/2405.17969) | [`Code`](https://github.com/zjunlp/KnowledgeCircuits) | [`Model`](http://knowledgecircuits.zjukg.cn/)
 * Mengru Wang, Ningyu Zhang, Ziwen Xu, Zekun Xi, Shumin Deng, Yunzhi Yao, Qishen Zhang, Linyi Yang, Jindong Wang, Huajun Chen. Detoxifying Large Language Models via Knowledge Editing. ACL 2024.  <br>
 [`arxiv`](https://arxiv.org/abs/2403.14472) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](https://www.zjukg.org/project/SafeEdit/)
 * Siyuan Cheng, Bozhong Tian, Qingbin Liu, Xi Chen, Yongheng Wang, Huajun Chen, Ningyu Zhang*. Can We Edit Multimodal Large Language Models? EMNLP2023. <br>
