@@ -325,6 +325,8 @@
 * Zhen Bi, Ningyu Zhang, Yida Xue, Yixin Ou, Daxiong Ji, Guozhou Zheng, Huajun Chen. OceanGPT: A Large Language Model for Ocean Science Tasks
 . ACL2024.  <br>
 [`arxiv`](https://arxiv.org/abs/2310.02031) | [`Code`](https://github.com/zjunlp/KnowLM) | [`Model`](https://huggingface.co/zjunlp/OceanGPT-7B-v0.1)
+* Jintian Zhang, Cheng Peng, Mengshu Sun, Xiang Chen, Lei Liang, Zhiqiang Zhang, Jun Zhou, Huajun Chen, Ningyu Zhang. OneGen: Efficient One-Pass Unified Generation and Retrieval for LLMs. EMNLP 2024 Findings.  <br>
+[`arxiv`](https://arxiv.org/abs/2409.05152) | [`Code`](https://github.com/zjunlp/OneGen) | [`Model`](https://huggingface.co/zjunlp/OneGen-EntityLinking-Llama2-7B)
 * Shumin Deng, Chengming Wang, Zhoubo Li, Ningyu Zhang, Zelin Dai, Hehong Chen, Feiyu Xiong, Huajun Chen*.Construction and Applications of Billion-Scale Pre-trained Multimodal Business Knowledge Graph.ICDE2023.  <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yincen Qu, Ningyu Zhang, Hui Chen, zelin Dai, Chengming Wang, Xiaoyu Wang, Qiang Chen and Huajun Chen. Commonsense Knowledge Salience Evaluation with a Benchmark Dataset in E-commerce. EMNLP2022. <br>
