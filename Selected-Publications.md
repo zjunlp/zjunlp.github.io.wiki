@@ -140,6 +140,7 @@
 
 [🔝](#)
 #### Reasoning & KG Pretrainig
+* Zezhong Xu, Yincen Qu, Wen Zhang, Lei Liang, Huajun Chen. InBox: Recommendation with Knowledge Graph using Interest Box Embedding. VLDB 2025. <br> [`arxiv`](*) | [`Code`](#) | [`Model`](#)
 * Wen Zhang, Yajing Xu, Peng Ye, Zhiwei Huang, Zezhong Xu, Jiaoyan Chen, Jeff Z. Pan, Huajun Chen. Start from Zero: Triple Set Prediction for Automatic Knowledge Graph Completion. TKDE 2024. <br>
 [`paper`](https://www.computer.org/csdl/journal/tk/5555/01/10529617/1WUyYatsBIk) | [`Code`](#) | [`Model`](#)
 * 朱渝珊, 张文, 王晓珂, 李志宇, 陈名杨, 姚祯, 陈辉, 陈华钧. 基于双向模仿蒸馏的电子商务知识图谱预训练模型高效增量学习方法. 软件学报 2024. <br>
