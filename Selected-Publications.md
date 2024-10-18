@@ -194,7 +194,7 @@
 #### Prompt Learning & Instruction-tuning
 * Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://arxiv.org/abs/2205.14704). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#) 
-* Ningyu Zhang, Luoqiu Li, Xiang Chen, Shumin Deng, Zhen Bi, Chuanqi Tan, Fei Huang, Huajun Chen*. Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners.. Tenth International Conference on Learning Representations. ICLR2022. <br>
+* Ningyu Zhang, Luoqiu Li, Xiang Chen, Shumin Deng, Zhen Bi, Chuanqi Tan, Fei Huang, Huajun Chen*. Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners. Tenth International Conference on Learning Representations. ICLR2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Hongbin Ye, Ningyu Zhang, Shumin Deng, Xiang Chen, Hui Chen, Feiyu Xiong, Xi Chen and Huajun Chen*. Ontology-enhanced Prompt-tuning for Few-shot Learning.  TheWebConference. WWW2022. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
@@ -205,6 +205,8 @@
 [🔝](#)
 
 #### Model/Knowledge Editing with LLM
+* Lingbing Guo, Zhongpu Bo, Zhuo Chen, Yichi Zhang, Jiaoyan Chen, Lan Yarong, Mengshu Sun, Zhiqiang Zhang, Yangyifei Luo, Qian Li, Qiang Zhang, Wen Zhang, Huajun Chen. MKGL: Mastery of a Three-Word Language. NeurIPS 2024. <br>
+[`arxiv`](https://arxiv.org/abs/2410.07526) | [`Code`](https://github.com/zjukg/MKGL) | [`Model`](#)
 * Peng Wang, Zexi Li, Ningyu Zhang, Ziwen Xu, Yunzhi Yao, Yong Jiang, Pengjun Xie, Fei Huang, Huajun Chen. WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models. NeurIPS 2024.  <br>
 [`arxiv`](https://arxiv.org/abs/2405.14768) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](#)
 * Yunzhi Yao, Ningyu Zhang, Zekun Xi, Mengru Wang, Ziwen Xu, Shumin Deng, Huajun Chen. Knowledge Circuits in Pretrained Transformers. NeurIPS 2024.  <br>
