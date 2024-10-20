@@ -269,6 +269,8 @@
 
 ### AI for Sciences
 #### AI for Molecules
+* Yuqiang Han, Xiaoyang Xu, Chang-Yu Hsieh, Keyan Ding, Hongxia Xu, Renjun Xu, Tingjun Hou, Qiang Zhang, Huajun Chen. [Retrosynthesis prediction with an iterative string editing model](https://www.nature.com/articles/s41467-024-50617-1). **Nature Communications**. 15, 6404 (2024). <br>
+[`arxiv`](https://www.nature.com/articles/s41467-024-50617-1) | [`Code`](https://github.com/yuqianghan/editretro) | [`Model`](https://github.com/yuqianghan/editretro)
 * Yin Fang, Xiaozhuan Liang, Ningyu Zhang, Kangwei Liu, Rui Huang, Zhuo Chen, Xiaohui Fan, Huajun Chen. [Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models](https://arxiv.org/abs/2306.08018). **ICLR**. 2024. <br>
 [`arxiv`](https://arxiv.org/abs/2306.08018) | [`Code`](https://github.com/zjunlp/Mol-Instructions) | [`Model`](https://github.com/zjunlp/Mol-Instructions)
 * Yin Fang, Ningyu Zhang, Zhuo Chen, Lingbing Guo, Xiaohui Fan, Huajun Chen. [Domain-Agnostic Molecular Generation with Self-feedback](https://arxiv.org/abs/2301.11259). **ICLR**. 2024. <br>
@@ -291,6 +293,8 @@
 [🔝](#)
 
 #### AI for Proteins
+* Zeyuan Wang, Qiang Zhang, Keyan Ding, Ming Qin, Xiaotong Li, Xiang Zhuang, Yu Zhao, Jianhua Yao, Huajun Chen. [DePLM: Denoising Protein Language Models for Property Optimization](https://nips.cc/virtual/2024/poster/95517). **NeurIPS**, 2024. <br>
+[`arxiv`](https://neurips.cc/virtual/2024/poster/95517) | [`Code`](https://github.com/HICAI-ZJU) | [`Model`](https://github.com/HICAI-ZJU)
 * Yuhao Wang, Qiang Zhang, Ming Qin, Xiang Zhuang, Xiaotong Li, Zhichen Gong, Zeyuan Wang, Yu Zhao, Jianhua Yao, Keyan Ding, Huajun Chen. [Knowledge-aware Reinforced Language Models for Protein Directed Evolution](). **ICML**. 2024. <br>
 [`arxiv`]() | [`Code`]() | [`Model`]()
 * Zeyuan Wang, Qiang Zhang, Keyan Ding, Ming Qin, Xiang Zhuang, Xiaotong Li, Huajun Chen. [InstructProtein: Aligning Human and Protein Language via Knowledge Instruction](https://arxiv.org/abs/2310.03269). **ACL**. 2024. <br>
