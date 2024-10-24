@@ -205,8 +205,6 @@
 [🔝](#)
 
 #### Model/Knowledge Editing with LLM
-* Lingbing Guo, Zhongpu Bo, Zhuo Chen, Yichi Zhang, Jiaoyan Chen, Lan Yarong, Mengshu Sun, Zhiqiang Zhang, Yangyifei Luo, Qian Li, Qiang Zhang, Wen Zhang, Huajun Chen. MKGL: Mastery of a Three-Word Language. NeurIPS 2024. <br>
-[`arxiv`](https://arxiv.org/abs/2410.07526) | [`Code`](https://github.com/zjukg/MKGL) | [`Model`](#)
 * Peng Wang, Zexi Li, Ningyu Zhang, Ziwen Xu, Yunzhi Yao, Yong Jiang, Pengjun Xie, Fei Huang, Huajun Chen. WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models. NeurIPS 2024.  <br>
 [`arxiv`](https://arxiv.org/abs/2405.14768) | [`Code`](https://github.com/zjunlp/EasyEdit) | [`Model`](#)
 * Yunzhi Yao, Ningyu Zhang, Zekun Xi, Mengru Wang, Ziwen Xu, Shumin Deng, Huajun Chen. Knowledge Circuits in Pretrained Transformers. NeurIPS 2024.  <br>
@@ -230,6 +228,12 @@
 [🔝](#)
 
 #### Knowledge Augmentation in LLM
+* Lingbing Guo, Zhongpu Bo, Zhuo Chen, Yichi Zhang, Jiaoyan Chen, Lan Yarong, Mengshu Sun, Zhiqiang Zhang, Yangyifei Luo, Qian Li, Qiang Zhang, Wen Zhang, Huajun Chen. MKGL: Mastery of a Three-Word Language. NeurIPS 2024. <br>
+[`arxiv`](https://arxiv.org/abs/2410.07526) | [`Code`](https://github.com/zjukg/MKGL) | [`Model`](#)
+* Junjie Wang, Mingyang Chen, Binbin Hu, Dan Yang, Ziqi Liu, Yue Shen, Peng Wei, Zhiqiang Zhang, Jinjie Gu, Jun Zhou, Jeff Z Pan, Wen Zhang, Huajun Chen. Learning to Plan for Retrieval-Augmented Large Language Models from Knowledge Graphs. EMNLP 2024 Findings. <br>
+[`arxiv`](https://arxiv.org/abs/2406.14282) | [`Code`](https://github.com/zjukg/LPKG) | [`Model`](#)
+* Yichi Zhang, Zhuo Chen, Lingbing Guo, yajing Xu, Wen Zhang, Huajun Chen. Making Large Language Models Perform Better in Knowledge Graph Completion. ACMMM 2024. <br>
+[`arxiv`](https://arxiv.org/abs/2310.06671) | [`Code`](https://github.com/zjukg/KoPA) | [`Model`](#)
 * Junjie Wang, Dan Yang, Binbin Hu, Yue Shen, Ziqi Liu, Wen Zhang, Jinjie Gu, Zhiqiang Zhang. Know Your Needs Better: Towards Structured Understanding of Marketer Demands with Analogical Reasoning Augmented LLMs. KDD 2024 <br>
 [`arxiv`](https://arxiv.org/pdf/2401.04319) | [`Code`](https://github.com/wjj0122/ARALLM) | [`Model`](#)
 * Yichi Zhang, Zhuo Chen, Yin Fang, Yanxi Lu, Fangming Li, Wen Zhang, Huajun Chen. Knowledgeable preference alignment for llms in domain-specific question answering. ACL 2024 Findings. <br>
