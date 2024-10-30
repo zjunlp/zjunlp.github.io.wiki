@@ -218,6 +218,8 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang*. [Editing Large Language Models: Problems, Methods, and Opportunities](https://arxiv.org/abs/2305.13172). EMNLP2023. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
+* Xiaohan Wang, Shengyu Mao, Shumin Deng, Yunzhi Yao, YUE SHEN, Lei Liang, Jinjie GU, Huajun Chen, Ningyu Zhang*. [Editing Conceptual Knowledge for Large Language Models](https://arxiv.org/abs/2403.06259). EMNLP2024. <br>
+[`arxiv`](#) | [`Code`](#) | [`Model`](#)
 
 [🔝](#)
 
