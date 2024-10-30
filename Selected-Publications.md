@@ -35,7 +35,7 @@
 [`arxiv`](#) | [`Code`](#) | [`Model`](#)
 * Jiaoyan Chen，Yuxia Geng，Zhuo Chen，Ian Horrocks，Jeff Z. Pan and Huajun Chen*. Knowledge-aware Zero-Shot Learning: Survey and Perspective. IJCAI2021 Survey Track. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#) <br>
-* Mengru Wang, Yunzhi Yao, Ziwen Xu, Shuofei Qiao, Shumin Deng, Peng Wang, Xiang Chen, Jia-Chen Gu, Yong Jiang, Pengjun Xie, Fei Huang, Huajun Chen, Ningyu Zhang.*. Knowledge Mechanisms in Large Language Models: A Survey and Perspective. EMNLP2024. <br>
+* Mengru Wang, Yunzhi Yao, Ziwen Xu, Shuofei Qiao, Shumin Deng, Peng Wang, Xiang Chen, Jia-Chen Gu, Yong Jiang, Pengjun Xie, Fei Huang, Huajun Chen, Ningyu Zhang*. Knowledge Mechanisms in Large Language Models: A Survey and Perspective. EMNLP2024. <br>
 [`arxiv`](#) | [`Code`](#) | [`Model`](#) <br>
 
 
